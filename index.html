@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17565c">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="origin">
+<title>あてなし</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+@font-face{font-family:Fuda;src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+0-FF}
+@font-face{font-family:Fuda;src:url(data:font/woff2;base64,d09GMgABAAAAAATIAA8AAAAACVQAAAR1AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbdhwaBmAAfBEICoZ8hR8BNgIkAzwLIAAEIAWESgcgDAcbTwcRFaQjEfxMyOQU9le+MUNxdNvkpHu54WEQJU5sT5JbR3bsEoFmpsyhEoJLD4gt5xExvQ/AQzAAtubsNmVyVQRyjtn/lzj50tA19UNg00h8wplV3H5JUUFdIrMJRmrRqNIgaQrmVWZEpd/hzAgQAgAKQYgQBLDUoRWycNrKxfgYgD+GfsGs5So5jw4MCrAPKjnoPBocYpvRgW4Ixyo0HgFhv7D0vMIvfRsu/AV8vOCPJidUoRrCWoBWGTmCB6qo9gPJMlzeowN/k8LTnpAZ0ACYOyo3Ziy9jBinr/j/q7isKFUBA6AqqCJQDwWAdaASGll2Y5gLVKEcmjJGTHlT2VQztUx908S0MD2MK5VADZdjq2pq/Ip//fzPD773na985mOveDlhN0mQUokY4ALX+beKIIAMAAAMAKBRKGTiKzYJjfF15IeNbJVy6Wph5FdNx5EXE5JeSPMDbCY2sAuCeXbC07AJheDAa7D1VRvqe2dtsxbeJNaqzGuj7lYRA0h4V10oaVeOcHR6bfzFPubunxBbnbVeoArBmgPjeUm5qdK4nM1bpUoKMne+8cmr+wcE8d5ac0psaJzNrhhnJ2hJcpZEY5e8Ovd10dveCNKE+1Fbbz7wxM76RibwGH/rUXbCAso1WVkmXj7DYr2AIHPv0BuDA40bY/dXG5ezM6IspOe0LLZM1uxpmjQ9uubtP25JbvnswCmK04/4Z5/EEo+02vh3q21XjfyaH27/cd7kyfPqUNl1ttF6sHNPXvAkbcLXY6h45P9oXtVbqjZz7sfkXecqOdcrWT69kC24LkOeH1W51vgrmtvphcL0G7+syBXH7vjh9vuL0/Xo/lj1Xqk9zeLl+cn3Pjz9/ktq5WsfKx6rmJ9xX65XJ/xBo8esHbyndcV9qnbZlsVj7V6udgXn7jrwV9JH7T5WvP+JZSL1/uIxMqn3K56bRtar4AXmJr2c61X1lhblRk+b4PXSuACqv9sd04dGt6S2Mfjsj82hztcuSfqeFMixbbV8YuiTd1a485FRXRZ98Pucyg2O7dzTsMF/7Wec79/P47ntM+6N7qxw+pKqB8lp7fQIAITlCau+/XD4lNj95gf6S4BnrlzyIsAXY39Y//+//3+1M/oKwEcBIPABqs3zRtC/3Qjs+sfSCtQGnHq89DvX4p5IW6mk3oavJX2F1Tvvt5Bm6r/reliVpYMO6YAAMVnK0h8PBQgC9AI0AqRYjiyTAm4DShOqcRtNEfEoTVOLlxuNKc2jBt83llHT0lwi/ikjusg19MVUNxOmcSJA8VXwHNc1uc4zlBue655V1QTXsKwrFgRpzgwTLezUEHOHVCTwDgkB7EOAfSifgDvHliHIbyxRLa9AmE5KLD3ddwELKY2f4KIzNA6A+09soDQlT4G1HMe9ZQdplIbtBKjjxQLRBI7hQWmoU8GJhHVZUC4JHlW6BZ/TVQE3zVWzpGvqgyoRD2WL9LmJOLA2tLR95KOprxEEntvfF1aNsf3YXxcApeN4Ejz+lJR23bWD) format("woff2");unicode-range:U+400-4FF}
+@font-face{font-family:Dela;src:url(dela.woff2) format("woff2");font-display:swap}
+:root{--p:#efe6d0;--t:#17565c;--m:#e2a72e;--r:#c0341f;--k:#f7f1e1;--warm:0%;--line:#17565c55;--dela:Dela,"Noto Sans JP",system-ui,sans-serif;--russo:Fuda,system-ui,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:var(--p);color:var(--t);-webkit-text-size-adjust:100%}
+body{margin:0;font:400 16px/1.7 system-ui,"Noto Sans JP","Hiragino Sans",sans-serif}
+main{max-width:480px;min-height:100dvh;margin:auto;padding:max(20px,env(safe-area-inset-top)) 20px max(20px,env(safe-area-inset-bottom))}
+h1,h2,h3,p,ul,fieldset{margin:0;padding:0;border:0}
+ul{list-style:none}
+h2{font:400 25px/1.4 var(--dela)}
+h3{font:400 19px/1.4 var(--dela);margin:30px 0 8px}
+small{font-size:13px;font-weight:400}
+button,input,textarea{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+.fill{display:block;width:100%;background:var(--r);color:var(--k);font:400 18px/1.4 var(--dela);text-align:center;padding:16px}
+.fill.sub,#resume:not([hidden])+#done{background:none;color:var(--t);box-shadow:inset 0 0 0 3px var(--t)}
+.fill:disabled{opacity:.4}
+.text{min-height:48px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.lead{margin-top:8px}
+.foot{font-size:13px;margin-top:24px}
+#notice,#upd{display:block;width:100%;background:var(--m);color:#0d383d;padding:12px 14px;margin-bottom:20px}
+#upd{font-weight:700}
+
+/* ラベル */
+.lab{display:block;width:100%;border:3px solid var(--t);background:var(--k);overflow:hidden}
+.lab svg{display:block;width:100%;height:auto}
+.lab .cap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 8px;padding:7px 9px 8px;border-top:3px solid var(--t);min-height:44px}
+.lab b{font:400 17px/1.35 var(--dela);overflow-wrap:anywhere}
+.lab small{color:var(--r);line-height:1.4;overflow-wrap:anywhere}
+.lab.big b{font-size:clamp(28px,9.5vw,42px);line-height:1.25;outline:0}.lab.big .cap{padding:10px 14px 12px}.lab.big small{display:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+/* 表紙と行き先選び */
+.top{margin:0 -20px 0;padding:max(26px,calc(env(safe-area-inset-top) + 10px)) 20px 0;color:var(--k);position:relative;overflow:hidden;background:repeating-conic-gradient(from 0deg at 82% 130%,var(--m) 0 6deg,var(--t) 6deg 12deg)}
+.top h1{font:400 40px/1.2 var(--dela);display:inline-block;background:var(--t);padding:8px 16px 10px;margin-left:-20px;padding-left:20px}
+.top p{font:400 17px/1 var(--russo);letter-spacing:.22em;background:var(--r);margin:26px -20px 0;padding:11px 20px}
+#first h2{margin-top:44px}#first .lead{margin-bottom:28px}
+#ready h2{margin:30px 0 12px}
+#renew{margin-top:24px;padding:12px 14px 4px;border:3px solid var(--r)}
+#by{display:flex;border:3px solid var(--t)}#by button{flex:1;min-height:46px;text-align:center;font-weight:700}#by [aria-pressed=true]{background:var(--t);color:var(--k)}
+#modes{display:grid;gap:10px;margin-top:12px}
+.mode{display:grid;grid-template-columns:138px 1fr;align-items:stretch;width:100%;border:3px solid var(--t);background:var(--k)}
+.mode:active{background:var(--m)}
+.num{display:flex;align-items:baseline;background:var(--t);color:var(--k);padding:12px 0 8px 12px;font:400 50px/1 var(--russo);letter-spacing:-.02em;border-right:3px solid var(--t);white-space:nowrap}
+.mode:nth-child(2) .num{background:var(--r)}.mode:nth-child(3) .num{background:var(--m);color:#0d383d}
+.num small{font:400 19px/1 var(--russo);letter-spacing:0;margin-left:3px}.num i{font:700 13px/1 system-ui,"Noto Sans JP",sans-serif;margin-left:2px;letter-spacing:0}.num>i{font-size:17px;margin-left:4px}
+.what{align-self:center;padding:8px 10px}
+.what b{display:block;font:400 18px/1.4 var(--dela)}.what span{font-size:13.5px;line-height:1.5;display:block}
+#sun{margin-top:10px;font-size:14px}
+#own{margin-top:28px;border-top:3px solid var(--t)}#own li{border-bottom:1px solid var(--line)}#own button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:56px;font:400 18px/1.4 var(--dela)}#own span{font:400 22px/1 var(--russo);color:var(--r)}
+#more{margin-top:28px}
+details{border-bottom:1px solid var(--line)}
+summary{padding:14px 0;font-weight:700;cursor:pointer}
+details>div{padding-bottom:16px}details>div .foot{margin-top:8px}
+label{display:flex;gap:12px;align-items:center;min-height:46px}
+input[type=checkbox],input[type=radio]{width:22px;height:22px;accent-color:var(--t);margin:0;flex:none}
+#areas li,#ken li{display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:56px;border-bottom:1px solid var(--line)}
+#areas span,#ken span:first-child{flex:1;line-height:1.45}#areas small,#ken small{display:block}
+#ken{margin-top:16px;border-top:3px solid var(--t)}#ken .has{font-size:14px}#ken summary small{display:inline;margin-left:12px}#ken .fill{margin:4px 0 8px}#ken details li:last-child{border-bottom:0}
+#kenbar{position:sticky;bottom:0;background:var(--p);padding:12px 0 max(12px,env(safe-area-inset-bottom))}#kenmsg:empty{display:none}#go{margin-top:12px}
+.file{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;cursor:pointer;position:relative}.file input{position:absolute;inset:0;opacity:0;cursor:pointer}.file:focus-within{outline:3px solid var(--r)}
+
+/* 歩く画面 */
+#walk{display:flex;flex-direction:column;min-height:calc(100dvh - 40px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}
+#state{font-size:14px;line-height:1.55;padding-bottom:8px}#state:empty{padding:0}
+.box{flex:1;min-height:300px;display:flex;flex-direction:column;border:4px solid var(--t)}
+.box>p{font:400 25px/1 var(--dela);background:var(--t);color:var(--k);text-align:center;padding:10px 0 14px}
+.box>p:last-child{font:400 21px/1 var(--russo);letter-spacing:.24em;background:var(--r);padding:11px 0 10px .24em}
+.field{flex:1;min-height:200px;background:color-mix(in oklab,var(--r) var(--warm),var(--t));position:relative;overflow:hidden}
+.field::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 3.75deg,var(--m) 0 7.5deg,transparent 7.5deg 15deg)}
+.field svg{position:absolute;left:5%;top:5%;width:90%;height:90%}
+#arrow{overflow:visible;will-change:transform}
+#arrow.idle{opacity:.25}
+#near,#cross{background:var(--m);color:#0d383d;padding:11px 13px;margin-top:10px;line-height:1.55}#near b{text-decoration:underline;text-underline-offset:4px}#cross{background:none;color:inherit;border:3px solid var(--t);font-size:14px}
+#dist{font:400 min(27vw,116px)/1 var(--russo);letter-spacing:-.02em;min-height:1em;margin-top:14px;white-space:nowrap}
+#dist small{font:400 min(10vw,44px)/1 var(--russo);letter-spacing:0;margin-left:8px;color:var(--r)}
+#walkmenu,#cancel{margin-top:4px}
+#walkmenu{display:flex;justify-content:space-between;gap:9px;font-size:14px}#walkmenu button{line-height:1.35}
+
+/* 着いた画面 */
+#found{min-height:calc(100dvh - 40px - env(safe-area-inset-top) - env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:flex-end}
+.quiz{display:grid;place-items:center;height:min(56vh,430px);border:4px solid var(--t);background:repeating-conic-gradient(from 3.75deg,var(--m) 0 7.5deg,var(--r) 7.5deg 15deg);margin-bottom:22px}.quiz span{display:grid;place-items:center;width:210px;height:210px;border-radius:50%;background:var(--p);font:400 130px/1 var(--russo);color:var(--r)}
+#guess h2,#endback h2{font-size:32px}#guess .fill,#endback .fill{margin-top:22px}
+#akind{margin-top:14px;font-size:17px}#akind span{display:block}#afact{margin-top:10px}
+#tipbox{margin-top:22px;padding-top:14px;border-top:3px solid var(--t)}#tipbox h3{margin:0 0 4px}#tip{font-size:18px}
+#amap{margin:14px 0 24px}#resume{margin-bottom:12px}#answer .text{display:block;margin-top:8px}
+.fields label{display:block;font-size:14px;margin-top:14px;min-height:0}
+.fields input,.fields textarea,#rtext{display:block;width:100%;margin-top:4px;padding:11px 12px;background:var(--k);border:2px solid var(--t);border-radius:0;font-size:16px;line-height:1.6;resize:vertical}
+.links{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:10px}.links a{padding:10px 0}
+
+/* 記録・地名・石 */
+#rec h2,#walks h2,#names h2,#labels h2,#stones h2,#stone h2,#fetch h2{margin:6px 0 8px}
+.rows li{border-bottom:1px solid var(--line)}.rows button{display:block;width:100%;padding:12px 0;font:400 17px/1.5 var(--dela)}.rows small{display:block;font:400 13px/1.6 system-ui,"Noto Sans JP",sans-serif}
+.cards{border-top:3px solid var(--t)}.cards summary{display:flex;align-items:center;gap:10px;line-height:1.45;list-style:none;font:400 18px/1.45 var(--dela)}.cards summary::-webkit-details-marker{display:none}.cards summary::after{content:"";width:9px;height:9px;margin:0 4px 4px auto;border:solid var(--t);border-width:0 2px 2px 0;transform:rotate(45deg);flex:none}.cards [open]>summary::after{transform:rotate(225deg);margin-bottom:-4px}.cards summary small{display:block;font:400 13px/1.5 system-ui,"Noto Sans JP",sans-serif}
+.rare{color:var(--r);font-weight:700}.rare:empty{display:none}.clue{margin-top:8px}
+#nlist{border-top:0}#names h3{padding:12px 0 6px;margin-bottom:0;border-bottom:3px solid var(--t)}
+#rmap{display:block;width:100%;height:320px;margin-top:16px}#rcross{margin-top:14px}#rcopy{margin-top:32px}#rcopied{min-height:28px;margin-top:8px}
+#stlist,#lblist{margin-top:18px}#newstone{margin-top:18px}
+#stkinds{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}#stkinds .lab{border-width:2px}#stkinds .cap{border-width:2px 0 0;padding:4px 3px 5px;min-height:38px;justify-content:center;align-items:center}#stkinds b{font:700 11.5px/1.3 system-ui,"Noto Sans JP",sans-serif;text-align:center}#stkinds small{display:none}#stkinds [aria-pressed=true]{outline:4px solid var(--r);outline-offset:0}
+#sthow{margin-top:12px;min-height:82px}#stad{font-size:14px;min-height:24px;color:var(--r);font-weight:700}#stsave{margin-top:22px}#stmsg{min-height:28px;margin-top:8px}
+
+/* 余白の地図 */
+#map{display:flex;flex-direction:column;height:calc(100dvh - 40px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}.bar{display:flex;align-items:center;gap:20px}#mapbtn{justify-content:space-between}
+.paper{flex:1;min-height:0;position:relative;margin:8px -20px}#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none}#nomap{position:absolute;inset:auto 50px 50%}
+</style>
+</head>
+<body>
+<main>
+<button id="upd" hidden>新しい版があります。押すと更新します</button>
+<p id="notice" role="status" hidden></p>
+
+<section id="home">
+  <div class="top"><h1>あてなし</h1><p lang="ru">БЕЗ ЦЕЛИ</p></div>
+  <div id="first">
+    <h2>矢印と距離だけを頼りに、知らないどこかへ。</h2>
+    <p class="lead">先に、行き先の一覧を県ごとに取り込みます。Wi-Fiのある所で一度だけ行えば、外では通信なしで使えます。</p>
+    <button class="fill" id="tofetch">行き先を取り込む</button>
+  </div>
+  <div id="ready" hidden>
+    <div id="renew" hidden><p>新しい機能を使うには、取り込んだ県を新しくしてください。Wi-Fiのある所で一度だけです。</p><button class="text" id="renewgo">新しくする</button></div>
+    <h2>どのくらい歩きますか</h2>
+    <div id="by" role="group" aria-label="選び方"><button data-by="dist">距離で</button><button data-by="time">時間で</button></div>
+    <div id="modes"></div>
+    <p id="sun"></p>
+    <ul id="own">
+      <li><button id="tolabels">集めたラベル<span id="c-labels"></span></button></li>
+      <li><button id="tostones">見つけた石<span id="c-stones"></span></button></li>
+      <li><button id="tonames">集めた地名<span id="c-names"></span></button></li>
+      <li><button id="tomap">余白の地図</button></li>
+      <li><button id="towalks">散歩の記録<span id="c-walks"></span></button></li>
+    </ul>
+    <div id="more">
+      <details><summary>行き先の種類</summary><div><div id="cats"></div><p class="foot">三角点は林や私有地の中にあることもあります。雪の時期は、山と一緒に外しておくと安心です。</p></div></details>
+      <details><summary>取り込んだ場所</summary><div><ul id="areas"></ul><button class="text" id="addarea">場所を足す</button></div></details>
+      <details><summary>矢印の向き</summary><div>
+        <label><input type="radio" name="base" value="device">端末の向きに合わせる（歩くとき）</label>
+        <label><input type="radio" name="base" value="course">進む方向に合わせる（バイクや車）</label></div></details>
+      <details><summary>歩いているときの知らせ</summary><div>
+        <label><input type="checkbox" id="sethint">近くに別の行き先があると震える</label>
+        <label><input type="checkbox" id="setborder">地名や市町村の境を越えると震える</label></div></details>
+      <details><summary>控え</summary><div>
+        <p>記録はこの端末のブラウザの中だけにあります。Chromeのデータを消すと一緒に消えるので、ときどき書き出してください。<span id="lastbk"></span></p>
+        <button class="text" id="bkout">ファイルに書き出す</button>
+        <label class="file">ファイルから読み込む<input type="file" id="bkin" accept=".json,application/json"></label>
+        <p id="bkmsg" role="status"></p>
+        <p class="foot">控えには歩いた道が入っています。GitHubなど、人に見える場所には置かないでください。</p></div></details>
+    </div>
+    <p class="foot">矢印は直線の方向です。川や線路、私有地は避けて、道のある方へ回ってください。運転中は停まってから見てください。</p>
+  </div>
+</section>
+
+<section id="fetch" hidden>
+  <button class="text" id="fetchback">戻る</button>
+  <h2>行き先を取り込む</h2>
+  <p>神社や石碑、橋、駅、三角点などの場所です。店は入っていません。1つの県は1MB前後です。</p>
+  <div id="ken"></div>
+  <div id="kenbar"><p id="kenmsg" role="status"></p><button class="fill" id="go" hidden>距離を選ぶ</button></div>
+  <p class="foot">道から離れすぎた場所は外してあります。船でしか行けない島は、その島にいるときだけ行き先になります。福島県は、帰還困難区域の残る双葉町、大熊町、浪江町、富岡町、葛尾村、飯舘村と、南相馬市の南部を外しています。</p>
+  <p class="foot">歩いた場所や行き先は、この端末の中だけに残ります。「地図で見る」や「由来を検索する」を押したときだけ、その場所や地名がGoogleか国土地理院のページに渡ります。</p>
+  <p class="foot">出典：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">国土地理院 最適化ベクトルタイル</a>（2026年11月版）と、<a href="https://github.com/smartnews-smri/japan-topography" target="_blank" rel="noopener noreferrer">国土数値情報の行政区域データ</a>を、個人が加工して作成。</p>
+</section>
+
+<section id="walk" hidden>
+  <p id="state" role="status"></p>
+  <div class="box"><p>あてなし</p>
+    <div class="field"><svg viewBox="0 0 280 280" aria-hidden="true"><circle cx="140" cy="140" r="140" fill="#efe6d0"/></svg><svg id="arrow" class="idle" viewBox="-20 -20 280 280" role="img" aria-label="行き先の方向を指す矢印"><path d="M126 8L206 234L126 182L46 234Z" fill="#17565c"/><path d="M120 2L200 228L120 176L40 228Z" fill="#c0341f"/></svg></div>
+    <p lang="ru" aria-hidden="true">БЕЗ ЦЕЛИ</p></div>
+  <button id="near" hidden>近くに何かあります。<b>寄ってみる</b></button>
+  <p id="cross" role="status" hidden></p>
+  <p id="dist"></p>
+  <div id="walkmenu" hidden></div>
+  <button class="text" id="cancel">やめる</button>
+</section>
+
+<section id="found" hidden>
+  <div id="guess"><div class="quiz" aria-hidden="true"><span>?</span></div><h2>このあたりです。</h2><p class="lead">まわりを見て、何が行き先だったか当ててみてください。</p><button class="fill" id="open">答えを見る</button></div>
+  <div id="flabel" hidden></div>
+  <div id="answer" hidden><p id="akind"></p><p id="afact"></p>
+    <div id="tipbox"><h3>見るところ</h3><p id="tip"></p><button class="text" id="tipnext">ほかの見どころ</button></div>
+    <div id="afields"></div><p id="amap" class="links"></p><button class="fill" id="resume">元の行き先へ続ける</button><button class="fill" id="done">おわる</button><button class="text" id="goback">出発した場所へ戻る矢印を出す</button></div>
+  <div id="endback" hidden><h2>出発した場所に戻りました。</h2><button class="fill" id="done2">おわる</button></div>
+</section>
+
+<section id="rec" hidden>
+  <button class="text" id="rback">戻る</button>
+  <h2 id="rtitle"></h2>
+  <p id="rfact"></p>
+  <canvas id="rmap" role="img" aria-label="歩いた道の線"></canvas>
+  <p id="rcross"></p>
+  <h3 id="rstoph">行った所</h3><div id="rstops" class="cards"></div>
+  <h3 id="rstoneh">見つけた石</h3><div id="rstones" class="grid"></div>
+  <h3 id="rnameh">通った地名</h3><div id="rnames" class="cards"></div>
+  <button class="fill" id="rcopy">日記用の文をコピー</button>
+  <p id="rcopied" role="status"></p><textarea id="rtext" rows="7" readonly hidden></textarea>
+  <div id="rdel"></div>
+</section>
+
+<section id="walks" hidden>
+  <button class="text home">戻る</button><h2>散歩の記録</h2>
+  <p id="nowalk">まだありません。歩き終えるとここに残ります。</p><ul id="wlist" class="rows"></ul>
+</section>
+
+<section id="labels" hidden>
+  <button class="text home">戻る</button><h2>集めたラベル</h2>
+  <p id="nolabel">まだありません。行き先に着くと、1枚ずつ残ります。</p><div id="lblist" class="grid"></div>
+</section>
+
+<section id="names" hidden>
+  <button class="text home">戻る</button><h2>集めた地名</h2>
+  <p>歩いた道から350m以内で、いちばん近い地名を拾います。境目では、隣の名前になることがあります。全国の数は、地図に載っている地名だけで数えたものです。</p>
+  <p id="noname" class="lead">まだありません。歩くと、通った所の地名がここに集まります。</p><div id="nlist" class="cards"></div>
+</section>
+
+<section id="stones" hidden>
+  <button class="text home">戻る</button><h2>見つけた石</h2>
+  <p>地図に載っていない石仏や石碑を、見つけた場所ごとに残します。</p>
+  <button class="fill" id="newstone">いまいる所の石を記録する</button>
+  <p id="nostone" class="lead">まだありません。村の境、道の分かれ目、寺や神社の入口、橋のたもとによくあります。</p><div id="stlist" class="grid"></div>
+</section>
+
+<section id="stone" hidden>
+  <button class="text" id="stback">やめて戻る</button><h2 id="sttitle"></h2>
+  <p id="stpos" role="status"></p>
+  <h3>どれに近いですか</h3>
+  <div id="stkinds"></div><p id="sthow" role="status"></p>
+  <div class="fields">
+    <label>彫られている文字<textarea id="sttext" rows="2" placeholder="読める所だけ"></textarea></label>
+    <label>年号<input id="styear" type="text" autocomplete="off" placeholder="例　文政七年"></label><p id="stad" role="status"></p>
+    <label>ひとこと<textarea id="stmemo" rows="2"></textarea></label></div>
+  <p class="foot">石には触れず、人の家の敷地には入らないでください。</p>
+  <button class="fill" id="stsave">記録する</button><p id="stmsg" role="status"></p><div id="stdel"></div>
+</section>
+
+<section id="map" hidden>
+  <div class="bar"><button class="text home">戻る</button><h2>余白の地図</h2></div>
+  <div class="paper"><canvas id="cv" role="img" aria-label="これまで歩いた道の線"></canvas><p id="nomap">まだ真っ白です。歩くと、歩いた所だけ線が残ります。</p></div>
+  <div class="bar" id="mapbtn"><button class="text" id="zlast">最近の散歩</button><button class="text" id="zall">全部</button><button class="text" id="zout">縮小</button><button class="text" id="zin">拡大</button></div>
+</section>
+</main>
+<script>
+'use strict';
+/* ---------- 種類の表 ---------- */
+// r: 着いたとみなす半径(m)。湖や公園は地図の文字の位置が中心にあるので大きめ
+const KIND = {
+  jinja:['神社','shaji',80], tera:['寺','shaji',80],
+  hi:['記念碑','ishibumi',70], densho:['自然災害伝承碑','ishibumi',70],
+  shiseki:['史跡・名勝・天然記念物','ishibumi',120], shiro:['城跡','ishibumi',150],
+  hashi:['橋','mizube',130], mizuumi:['湖沼','mizube',400], taki:['滝','mizube',130], dam:['ダム','mizube',250],
+  seki:['堰','mizube',130], suimon:['水門','mizube',130], todai:['灯台','mizube',120], umibe:['海辺','mizube',300], fusha:['風車','mizube',150],
+  shizen:['自然の地形','mizube',200],
+  eki:['駅','machi',130], michi:['道の駅','machi',150], koen:['公園','machi',250], haku:['博物館','machi',90],
+  tosho:['図書館','machi',90], bunka:['文化施設','machi',120], dobutsu:['水族館・動植物園','machi',250], onsen:['温泉','machi',120],
+  yama:['山','yama',200], sankaku:['三角点','ten',60], kijun:['電子基準点','ten',60]
+};
+const CAT = {
+  shaji:'神社と寺', ishibumi:'石碑と史跡', mizube:'橋・水辺・自然', machi:'駅・公園・文化施設', yama:'山', ten:'三角点と電子基準点'
+};
+const MODES = {
+  sugu:{name:'すぐそこ', min:150, max:1000, big:'1'},
+  sanpo:{name:'さんぽ', min:1000, max:2000, big:'2'},
+  hashiri:{name:'ひとっ走り', min:2000, max:8000, big:'8'},
+  toode:{name:'遠出', min:8000, max:20000, big:'20'}
+};
+// 時間で選ぶ：分速75m、道の曲がりを1.35倍、着いた先で過ごす時間を引いて、片道の直線距離にする
+for (const [id, t, stay, big, unit] of [['t30', 30, 4, '30', '分'], ['t60', 60, 8, '1', '時間'], ['t120', 120, 15, '2', '時間']]) {
+  const max = Math.round((t - stay) * 75 / 2 / 1.35 / 50) * 50; MODES[id] = { t, min: 150, pref: max * .45, max, big, unit }; }
+/* ---------- ラベルの絵 ---------- */
+const P = '#efe6d0', T = '#17565c', M = '#e2a72e', R = '#c0341f';
+const f_ = (c, d) => `<path d="${d}" fill="${c}"/>`, s_ = (c, w, d) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const o_ = (c, x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`, g_ = c => f_(c, 'M-74 44H74V58H-74Z');
+const torii = c => f_(c, 'M-52 -40Q0 -30 52 -40L50 -27Q0 -18 -50 -27Z') + f_(c, 'M-42 -12H42V-3H-42Z') + f_(c, 'M-32 -30L-36 58H-24L-21 -30Z') + f_(c, 'M32 -30L36 58H24L21 -30Z');
+const ishi = c => f_(c, 'M-26 58V-22Q-24 -50 0 -52Q24 -50 26 -22V58Z');
+const nami = (c, y, w = 4) => s_(c, w, `M-70 ${y}q9 -9 18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0`);
+const yama3 = (c, y, k = 1) => f_(c, `M${-24 * k} ${y}L${-13 * k} ${y - 20 * k}L${-5 * k} ${y - 8 * k}L0 ${y - 28 * k}L${7 * k} ${y - 8 * k}L${14 * k} ${y - 19 * k}L${24 * k} ${y}Z`);
+const ART = { // 種類: [地の色, 絵]
+  jinja: [T, o_(R, 0, 6, 46) + torii(P)],
+  tera: [M, o_(P, 0, 0, 50) + f_(R, 'M-30 -44H30V-35H-30Z') + f_(T, 'M-62 -2Q-36 -12 -28 -35H28Q36 -12 62 -2L57 9H-57Z') + f_(P, 'M-42 9H42V44H-42Z') + s_(T, 5, 'M-34 12V42M-12 12V42M12 12V42M34 12V42') + f_(T, 'M-56 44H56V58H-56Z')],
+  hi: [R, o_(M, 0, 0, 48) + ishi(P) + s_(T, 5, 'M-10 -24H10M-10 -6H10M-10 12H10') + f_(T, 'M-44 46H44V58H-44Z')],
+  densho: [T, f_(M, 'M-74 30Q-58 -44 2 -34Q30 -28 26 -6Q18 -22 2 -16Q-14 -8 0 14Q30 34 74 8V58H-74Z') + s_(P, 4, 'M-58 34Q-44 -18 -4 -22M-38 40Q-32 6 -14 -2') + `<g transform="translate(40 8) scale(.8)">${ishi(P)}${s_(R, 6, 'M-10 -18H10M-10 4H10M-10 26H10')}</g>`],
+  shiseki: [M, f_(T, 'M-40 -50L-24 -34L-12 -48L0 -34L12 -48L24 -34L40 -50L28 -10Q36 20 20 58H-20Q-36 20 -28 -10Z') + s_(P, 4, 'M-27 -8L-14 4L0 -8L14 4L27 -8M-28 12H28') + s_(R, 5, 'M-24 28Q-12 18 0 28T24 28')],
+  shiro: [T, o_(M, 30, -34, 20) + f_(P, 'M-66 58Q-46 30 -40 -2H40Q46 30 66 58Z') + s_(T, 3, 'M-42 16H42M-52 36H52M-20 -2V16M10 -2V16M-34 16V36M-4 16V36M26 16V36M-24 36V58M14 36V58M40 36V58') + s_(P, 4, 'M-10 -2V-58') + f_(R, 'M-8 -58L26 -46L-8 -34Z')],
+  hashi: [M, f_(R, 'M-66 34A66 58 0 0 1 66 34H54A54 46 0 0 0 -54 34Z') + s_(P, 5, 'M-36 34V2M-18 34V-9M0 34V-12M18 34V-9M36 34V2') + f_(P, 'M-74 32H74V42H-74Z') + f_(T, 'M-74 42H74V58H-74Z') + s_(P, 2.5, 'M-56 51h22M-14 51h34M40 51h20')],
+  mizuumi: [T, o_(M, 26, -30, 22) + s_(P, 5, 'M-56 -44q10 -8 14 3q4 -11 14 -3M-30 -22q8 -7 11 2q3 -9 11 -2M-4 -52q8 -7 11 2q3 -9 11 -2') + f_(P, 'M-74 10H74V58H-74Z') + nami(T, 24) + nami(T, 42)],
+  taki: [R, f_(T, 'M-74 -60L-22 -46L-16 58H-74Z') + f_(T, 'M74 -70L20 -46L16 58H74Z') + f_(P, 'M-22 -46H20L17 48H-17Z') + s_(T, 3, 'M-10 -36V38M2 -40V42M11 -30V34') + f_(M, 'M-44 46Q0 32 44 46V58H-44Z')],
+  dam: [M, f_(R, 'M-74 10L-34 -56L0 -10L30 -46L74 10Z') + f_(P, 'M-74 -6Q0 16 74 -6V40Q0 60 -74 40Z') + s_(T, 6, 'M-22 14V44M0 16V46M22 14V44') + f_(T, 'M-74 46Q0 64 74 46V58H-74Z')],
+  seki: [T, f_(P, 'M-74 -30H74V-12H-74Z') + nami(T, -20, 3) + f_(M, 'M-74 -12H74V-2H-74Z') + s_(P, 6, 'M-60 4V30M-42 4V34M-24 4V30M-6 4V34M12 4V30M30 4V34M48 4V30M64 4V34') + f_(P, 'M-74 38H74V58H-74Z') + nami(T, 49, 3)],
+  suimon: [R, f_(P, 'M-52 -34H-36V44H-52ZM36 -34H52V44H36Z') + f_(P, 'M-60 -48H60V-32H-60Z') + f_(T, 'M-34 -8H34V30H-34Z') + s_(M, 5, 'M-34 4H34M-34 18H34') + s_(P, 5, 'M0 -32V-8') + o_(M, 0, -56, 10) + f_(T, 'M-74 40H74V58H-74Z') + nami(P, 49, 3)],
+  todai: [T, f_(M, 'M0 -40L-74 -66V-14Z') + f_(M, 'M0 -40L74 -66V-14Z') + f_(P, 'M-13 -26H13L20 44H-20Z') + f_(R, 'M-15 -4H15L17 14H-17Z') + f_(P, 'M-12 -52H12V-28H-12Z') + f_(R, 'M-15 -52L0 -66L15 -52Z') + f_(P, 'M-74 42H74V58H-74Z') + nami(T, 50, 3)],
+  umibe: [M, o_(R, 0, 8, 40) + f_(T, 'M-74 8H74V58H-74Z') + nami(P, 20) + nami(P, 34) + nami(P, 48)],
+  fusha: [R, o_(M, 0, -18, 38) + f_(P, 'M-4 -16H4L8 58H-8Z') + `<g transform="translate(0 -18) rotate(12)">${[0, 120, 240].map(a => `<path d="M0 0L10 -14L3 -52L-3 -52L-4 -10Z" fill="${P}" transform="rotate(${a})"/>`).join('')}</g>` + o_(T, 0, -18, 6) + g_(T)],
+  shizen: [T, f_(P, 'M-74 58L-56 -10L-30 -36L-14 58Z') + f_(P, 'M74 58L60 -22L34 -44L16 58Z') + f_(M, 'M-14 58L-6 10L4 4L16 58Z') + s_(R, 6, 'M46 -40V-60') + f_(R, 'M28 -52Q46 -78 64 -52Z') + s_(T, 3, 'M-50 0L-40 24M50 -14L42 16')],
+  eki: [M, f_(T, 'M-40 -44Q0 -58 40 -44V36H-40Z') + f_(P, 'M-30 -32H-4V-8H-30ZM4 -32H30V-8H4Z') + o_(P, 0, 12, 10) + o_(R, -26, 22, 6) + o_(R, 26, 22, 6) + f_(R, 'M-46 32H46V42H-46Z') + s_(T, 5, 'M-30 44L-52 58M30 44L52 58M-40 51H40')],
+  michi: [T, f_(P, 'M-10 -20H10L56 58H-56Z') + s_(T, 6, 'M0 -12V0M0 12V26M0 38V58') + s_(M, 6, 'M36 -10V-56') + f_(M, 'M10 -62H54L66 -50L54 -38H10Z') + f_(R, 'M-74 -20L-46 -48L-22 -20Z')],
+  koen: [M, o_(T, -14, -20, 36) + f_(R, 'M-20 6H-8V50H-20Z') + s_(P, 6, 'M20 24H66M20 36H66M26 38V50M60 38V50') + g_(T)],
+  haku: [T, f_(R, 'M-60 -20L0 -54L60 -20Z') + f_(P, 'M-56 -20H56V-10H-56ZM-60 40H60V58H-60Z') + f_(P, 'M-48 -8H-34V38H-48ZM-20 -8H-6V38H-20ZM6 -8H20V38H6ZM34 -8H48V38H34Z') + o_(M, 0, -33, 8)],
+  tosho: [R, o_(M, 0, -26, 28) + f_(P, 'M0 -4Q-30 -24 -62 -10V44Q-30 30 0 48Z') + f_(P, 'M0 -4Q30 -24 62 -10V44Q30 30 0 48Z') + s_(T, 4, 'M0 -2V46M-50 4Q-30 -4 -12 6M-50 18Q-30 10 -12 20M50 4Q30 -4 12 6M50 18Q30 10 12 20')],
+  bunka: [M, f_(T, 'M-60 -52H60V50H-60Z') + f_(P, 'M-48 -40H48V34H-48Z') + f_(R, 'M-48 -40H48Q40 -24 30 -28Q18 -14 0 -26Q-18 -14 -30 -28Q-40 -24 -48 -40Z') + f_(R, 'M-48 -34Q-24 -10 -40 34H-48ZM48 -34Q24 -10 40 34H48Z') + o_(M, 0, 16, 10) + f_(T, 'M-70 46H70V58H-70Z')],
+  dobutsu: [T, f_(P, 'M-46 2Q-10 -36 30 2Q-10 40 -46 2Z') + f_(R, 'M22 2L58 -22Q50 2 58 26Z') + o_(T, -26, -4, 5) + s_(M, 4, 'M-6 -10Q4 2 -6 14M8 -8Q16 2 8 12') + `<circle cx="-50" cy="-30" r="6" fill="none" stroke="${M}" stroke-width="4"/><circle cx="-36" cy="-48" r="4" fill="none" stroke="${M}" stroke-width="3"/>`],
+  onsen: [R, s_(P, 9, 'M-26 -2Q-38 -18 -26 -32T-26 -60M0 -2Q-12 -18 0 -32T0 -64M26 -2Q14 -18 26 -32T26 -60') + f_(M, 'M-58 10H58Q52 50 0 52Q-52 50 -58 10Z') + f_(T, 'M-50 16H50Q44 26 0 27Q-44 26 -50 16Z')],
+  yama: [M, o_(R, 36, -38, 17) + f_(P, 'M-74 58L-18 -46L12 8L30 -14L74 58Z') + f_(T, 'M-18 -46L0 -14L-12 -4L-20 -16L-32 -6L-36 -12Z')],
+  sankaku: [T, f_(M, 'M-74 58Q0 -14 74 58Z') + f_(P, 'M-12 -14H12V34H-12Z') + s_(T, 4, 'M0 -8V6M-7 -1H7') + s_(P, 5, 'M0 -66L24 -28H-24Z') + o_(R, 0, -40, 5)],
+  kijun: [R, f_(P, 'M-9 -14H9L11 58H-11Z') + f_(P, 'M-16 -14Q0 -36 16 -14Z') + o_(M, 42, -46, 11) + s_(M, 3, 'M34 -40L4 -28M36 -36L14 -14M50 -38L66 -20M52 -48L72 -44') + s_(P, 4, 'M-26 -26Q-34 -14 -26 -2M-38 -34Q-52 -14 -38 6') + g_(T)]
+};
+// 野の石：[名前, 見分け方, 地の色, 絵]
+const STONE = {
+  koshin: ['庚申塔', '「庚申」の文字、三匹の猿、腕の多い青面金剛の像など。60日に一度の庚申の夜に集まった人たちが建てた。', T, ishi(P) + [-15, 0, 15].map(x => o_(R, x, 22, 6) + f_(R, `M${x - 6} 42Q${x} 24 ${x + 6} 42Z`)).join('') + o_(M, 0, -20, 11)],
+  bato: ['馬頭観音', '頭の上に馬の顔がある像か、「馬頭観世音」の文字。荷を運んだ馬の供養に建てたものが多い。', M, ishi(P) + f_(R, 'M-6 42V16L-18 14L-20 6L-6 -14L-4 -26L4 -18Q18 -6 18 42Z') + o_(P, -3, -3, 2.5)],
+  dosojin: ['道祖神', '「道祖神」の文字か、男女が並んだ像。村の入口や境に置かれることが多い。', R, ishi(P) + o_(T, -10, -14, 7) + f_(T, 'M-20 36Q-18 -6 -10 -6Q-1 -6 -1 36Z') + o_(M, 10, -14, 7) + f_(M, 'M20 36Q18 -6 10 -6Q1 -6 1 36Z')],
+  tsuki: ['月待塔', '「二十三夜」「十九夜」などの文字。決まった月の夜に集まり、月の出を待った人たちが建てた。', T, `<path d="M34 -66A24 24 0 1 0 58 -30A20 20 0 1 1 34 -66Z" fill="${M}"/><g transform="translate(-14 0)">${ishi(P)}${s_(T, 5, 'M-8 -24H8M-8 -14H8M-12 6H12M-12 16H12M-12 26H12')}</g>`],
+  yamagami: ['山の神', '「山神」の文字。山仕事の神のほか、安産を祈る小牛田の山神を祀った石もある。', M, yama3(T, 58, 2.6) + ishi(P) + yama3(R, 8, .8) + s_(T, 5, 'M0 18V42')],
+  mizugami: ['水の神', '「水神」「弁財天」などの文字。川や水路、池のそばを探す。', R, ishi(P) + s_(T, 5, 'M-14 -16q5 -6 9 0t9 0t9 0M-14 0q5 -6 9 0t9 0t9 0M-14 16q5 -6 9 0t9 0t9 0') + f_(T, 'M-74 42H74V58H-74Z') + nami(P, 50, 3)],
+  sanzan: ['出羽三山の碑', '「湯殿山」「月山」「羽黒山」の文字。お参りした人たちが建てた。東北にも関東にもある。', T, o_(M, 0, -16, 46) + ishi(P) + yama3(R, 4, .9) + s_(T, 5, 'M-10 18V42M0 14V42M10 18V42')],
+  shaji: ['遠い社寺の碑', '「古峯神社」「秋葉山」「金毘羅」など、遠くの社寺の名前。火伏せや旅の無事を祈った。', M, ishi(P) + `<g transform="translate(0 6) scale(.42)">${torii(R)}</g>`],
+  jizo: ['地蔵', '丸い頭の僧の姿。赤い前掛けをしていることが多い。六体並んでいれば六地蔵。', T, o_(M, 0, -28, 30) + o_(P, 0, -28, 17) + f_(P, 'M-28 46Q-26 -8 0 -8Q26 -8 28 46Z') + f_(R, 'M-17 -10H17L12 16Q0 24 -12 16Z') + s_(M, 4, 'M36 46V-34') + f_(P, 'M-40 46H40V58H-40Z')],
+  kuyo: ['供養塔', '「南無阿弥陀仏」「念仏供養」「三界万霊」などの文字。飢饉や災害で亡くなった人のために建てたものもある。', R, ishi(P) + s_(T, 6, 'M0 -34V26') + f_(M, 'M-34 58Q-34 34 -14 40Q0 26 14 40Q34 34 34 58Z')],
+  itabi: ['板碑', '板のような石に、梵字を大きく彫ったもの。中世の供養塔で、関東では緑がかった石が多い。', M, f_(T, 'M-24 58V-34L0 -60L24 -34V58Z') + s_(P, 3, 'M-20 -28H20M-20 -22H20') + `<circle cx="0" cy="0" r="13" fill="none" stroke="${P}" stroke-width="3"/>` + s_(P, 4, 'M-5 -5Q6 -8 4 0Q2 6 -5 6') + s_(P, 3, 'M-10 24V44M0 24V48M10 24V44')],
+  gorin: ['五輪塔など', '形の違う石を積み重ねた塔。墓や供養のために建てた。', T, f_(P, 'M-26 30H26V56H-26Z') + o_(P, 0, 12, 20) + f_(R, 'M-30 -4L-16 -24H16L30 -4Z') + f_(M, 'M-16 -26A16 12 0 0 0 16 -26Z') + f_(P, 'M0 -58Q16 -42 0 -30Q-16 -42 0 -58Z')],
+  michi: ['道しるべ', '「右〇〇 左〇〇」の文字。庚申塔などが道しるべを兼ねていることもある。', R, ishi(P) + f_(T, 'M-16 -26H4V-34L20 -20L4 -6V-14H-16Z') + f_(M, 'M16 8H-4V0L-20 14L-4 28V20H16Z')],
+  kaiko: ['蚕の神', '「蚕神」「蚕影山」などの文字。桑を植えて蚕を飼った土地で見つかる。', M, f_(T, 'M34 -10Q74 -40 60 -66Q24 -64 20 -26Z') + ishi(P) + `<ellipse cx="-6" cy="-14" rx="13" ry="8" fill="${R}" transform="rotate(-24 -6 -14)"/><ellipse cx="7" cy="10" rx="13" ry="8" fill="${T}" transform="rotate(18 7 10)"/>`],
+  hokora: ['小さな祠', '石や木の小さな社。家の敷地にあるものはその家の神様なので、道から見るだけにする。', T, o_(M, 0, -10, 44) + f_(R, 'M-44 -10L0 -48L44 -10L36 -2H-36Z') + f_(P, 'M-26 -2H26V40H-26Z') + f_(T, 'M-10 8H10V40H-10Z') + f_(P, 'M-38 40H38V58H-38Z')],
+  nazo: ['分からない石', '分からなければこれで残す。文字と場所があれば、あとで調べられる。', R, ishi(P) + s_(T, 9, 'M-10 -18Q-8 -32 4 -30Q16 -26 8 -12Q0 -4 0 8') + o_(T, 0, 26, 6)]
+};
+const drawArt = (bg, art) => `<svg viewBox="-74 -82 148 140" aria-hidden="true"><path d="M-80 -90H80V64H-80Z" fill="${bg}"/>${art}</svg>`;
+const artOf = k => drawArt(...ART[k]), stoneArt = k => drawArt(STONE[k][2], STONE[k][3]);
+/* ---------- 着いた先で見るもの ---------- */
+const TIP = {
+  jinja: ['鳥居の額。名前がなければ、石柱やのぼり、社殿の中の札も見る。', '狛犬の口。片方が開き、片方が閉じていることが多い。台座に、奉納した年や石工の名が彫られていないか。', '鳥居のいちばん上の横木。両端が反っているか、まっすぐか。', '手水鉢や石灯籠の年号。社殿より古いものが混じっていないか。', '境内の隅。小さな石の祠や石碑が、まとめて置かれていないか。', '石の鳥居や灯籠に「不」に似た印がないか。明治のはじめに高さを測った目印で、各地に残っている。', '社殿がどちらを向いているか。その先に山や川、集落の何が見えるか。'],
+  tera: ['山門や本堂の額。寺の名前とは別に、「〇〇山」という山号が書かれていることがある。', '参道や入口の地蔵。六体並んでいれば六地蔵。', '古い石塔を一か所に集めた所がないか。いちばん古い年号を探す。', '本堂の屋根。形と、何で葺いてあるか。', '掲示板の言葉。', '境内でいちばん太い木。何の木か。'],
+  hi: ['正面より裏側。建てた年と人の名前は、裏や台座に彫られていることが多い。', '何を記念した碑か。開墾、水路、耕地整理、戦争、災害、学校の跡など。', '読めない字は、斜めから光を当てると影が出て読みやすくなる。', '碑の向き。誰に読ませたくて、この向きに建てたのか。', '漢字ばかりの碑文なら、年号と地名だけ拾って読む。'],
+  densho: ['何年の、どんな災害か。碑を建てた年とは違うことがある。', '水や土砂が、どちらから来たのか。碑の場所から地形を見る。', '後の人に何をしろと書いてあるか。', 'いま立っている所は、まわりより高いか低いか。'],
+  shiseki: ['説明板。国、県、市町村のどれが指定したものか。', '地形。まわりより高いか、水に近いか。ここが選ばれた理由を考える。', '説明板に書いていないこと。何が残っていて、何が復元か。', '昔の人が、ここから何を見ていたか。'],
+  shiro: ['地面の不自然な盛り上がりとへこみ。土塁や堀の跡かもしれない。', '城の側から見下ろして、道や川の何を見張れたか。', 'まわりの地名。「館」「舘」「城」「内町」が付いていないか。', '曲がり角の多い道。攻めにくくするために曲げた名残かもしれない。'],
+  hashi: ['端の柱の名板。橋の名、川の名、できた年月が、四隅に分けて付いていることが多い。', 'ひらがなの名板。「ばし」と読む橋でも、「はし」と書いてあることがある。', 'すぐ隣に、古い橋の台や柱が残っていないか。', '橋の真ん中から、上流と下流のどちらが遠くまで見えるか。', '川の名前は、地図や地元の呼び方と同じか。'],
+  mizuumi: ['自然の湖か、人が造ったため池か。長い堤があれば、ため池かもしれない。', '水の入口と出口。水門や水路を探す。', '水鳥。何羽いて、どちらを向いているか。', '岸に、水神や弁天の祠がないか。', '水面に何が映っているか。'],
+  taki: ['水の落ち口の岩。まわりの岩と色や硬さが違わないか。', '滝のそばに、不動明王や小さな祠がないか。', '音。近づく前に、どの辺りから聞こえ始めたか。', '滝つぼに近づきすぎない。増水と凍結の時期は特に。'],
+  dam: ['コンクリートの壁か、岩や土を積んだ山か。', '名板の完成年と、水没した集落の碑がないか。', '水はどこから出て、どこへ行くか。', '壁の上から、下流の集落がどう見えるか。'],
+  seki: ['堰の上と下で、水面の高さがどれだけ違うか。', '取り入れた水がどこへ行くか。水路をたどれる所まで目で追う。', '魚が上るための階段のような道がないか。', '造った年と、造った人の名。'],
+  suimon: ['門を上げ下げする機械と、名板の年月。', '閉めたとき、どちらの水を止めるための門か。', '門のそばに、水位を測る目盛りがないか。'],
+  todai: ['光り方は灯台ごとに決まっている。暗くなったら、何秒に1回光るか数える。', '建てた年の板がないか。', '海から見て、まわりの何と見分けるための色か。', '灯台の足元で、昔の官舎の跡を探す。'],
+  umibe: ['流れ着いたもの。どこから来たか分かる文字がないか。', '波の間隔。10回数えて、何秒かかるか。', '岩の割れ目や縞が、どちらに傾いているか。', '津波の高さや避難先を示す板。いま立っている所からどれだけ上か。', '波が高い日は、岩場に下りない。'],
+  fusha: ['羽根がどちらを向いているか。いまの風の向きと比べる。', '羽根が1周するのに何秒かかるか。', '音がどの辺りまで聞こえるか。'],
+  shizen: ['名前の由来になりそうなものが見えるか。', '水はどこから来て、どこへ行くか。', '人が使っていた跡。道の石積み、祠、古い標識など。', '同じ場所に、もう一度別の季節に来るとしたらいつか。'],
+  eki: ['駅舎の柱や入口に、小さな札がないか。「建物財産標」といって、建てた年月が書かれていることがある。', '使われていないホームや線路の跡。', '駅前に、古い旅館や倉庫、運送店の建物が残っていないか。', '駅の名前は、まわりの地名と同じか。違えば、どちらが先か。', '次の列車まで何分あるか。'],
+  michi: ['地元の人が買っている棚。', 'このあたりの地図の看板。知らない名前を1つ見つける。', '野菜の袋に書かれた生産者の地名。'],
+  koen: ['公園になる前は何だった所か。石碑や説明板を探す。', 'いちばん古そうな遊具か木。', '公園の名前は、まわりの地名と同じか。', 'ベンチに座って、見える範囲の音を3つ数える。'],
+  haku: ['建物。いつ、誰が設計したか書かれた板がないか。', '郷土の展示。今日歩いた道が地図に載っていないか。', '休館日だったら、開いている日を控えて帰る。'],
+  tosho: ['郷土の棚。市町村史の「地名」の所で、今日拾った地名を引く。', '古い住宅地図か航空写真。今日歩いた道は、昔からあるか。', '入口の掲示。知らない催しを1つ見つける。'],
+  bunka: ['入口の近くの定礎。年月が彫られていることがある。', '建つ前は何があった所か。', '掲示板のポスター。次に来る理由になるものがないか。'],
+  dobutsu: ['いちばん人が少ない檻か水槽。', '説明板の、いつどこから来たかの行。', '園ができた年。'],
+  onsen: ['泉質を書いた紙。脱衣所や受付に貼られていることが多い。', '湯けむりか、湯の匂い。どこから来ているか。', '共同浴場か足湯がないか。', '湯が流れた後の、石の色。'],
+  yama: ['どこから見た形が、いちばん山らしいか。', '頂上か登り口に、祠や石碑がないか。', '山の名前は、ふもとの集落の呼び方と同じか。', '雪や暗さが気になったら、登らずに眺めて終わりにする。'],
+  sankaku: ['石の柱なら、上の面と横の面に何が刻まれているか。', '石の種類。国土地理院の三角点の多くは、香川県の小豆島の花こう岩が使われている。', 'なぜここが選ばれたか。昔は、ほかの三角点が見通せる場所だったはず。', '見つからなければ、草や落ち葉の下かもしれない。動かしたり傷つけたりしない。'],
+  kijun: ['高さ5mほどのステンレスの柱。上の部分で衛星の電波を受けて、地面の動きを測っている。', '柱の足元に、金属の標がないか。', 'まわりに建物や高い木がない理由。']
+};
+/* ---------- 小道具 ---------- */
+const $ = s => document.querySelector(s);
+const el = (t, a = {}, ...c) => { const e = document.createElement(t);
+  for (const k in a) k === 'on' ? e.addEventListener('click', a[k]) : k in e && k !== 'list' ? e[k] = a[k] : e.setAttribute(k, a[k]);
+  e.append(...c.filter(x => x != null)); return e; };
+const rad = d => d * Math.PI / 180, deg = r => r * 180 / Math.PI, mod = (a, n) => ((a % n) + n) % n;
+function dist(a, b, c, d) { const p = rad(c - a), q = rad(d - b);
+  const h = Math.sin(p / 2) ** 2 + Math.cos(rad(a)) * Math.cos(rad(c)) * Math.sin(q / 2) ** 2;
+  return 12742000 * Math.asin(Math.min(1, Math.sqrt(h))); }
+function bearing(a, b, c, d) { const q = rad(d - b);
+  return mod(deg(Math.atan2(Math.sin(q) * Math.cos(rad(c)), Math.cos(rad(a)) * Math.sin(rad(c)) - Math.sin(rad(a)) * Math.cos(rad(c)) * Math.cos(q))), 360); }
+// 磁北と真北のずれ（西向きが正・度）。国土地理院の2020.0年値の近似式
+function declination(la, lo) { if (la < 24 || la > 46 || lo < 122 || lo > 149) return 0;
+  const p = la - 37, l = lo - 138;
+  return (8 * 60 + 15.822 + 18.462 * p - 7.726 * l + 0.007 * p * p - 0.007 * p * l - 0.655 * l * l) / 60; }
+function fmt(m) { return m >= 9950 ? [String(Math.round(m / 1000)), 'km'] : m >= 1000 ? [(m / 1000).toFixed(1), 'km']
+  : m >= 100 ? [String(Math.round(m / 10) * 10), 'm'] : [String(Math.max(5, Math.round(m / 5) * 5)), 'm']; }
+const fmtS = m => fmt(m).join('');
+const store = { get(k, d) { try { const v = localStorage.getItem('atenashi.' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { v == null ? localStorage.removeItem('atenashi.' + k) : localStorage.setItem('atenashi.' + k, JSON.stringify(v)); } catch {} } };
+
+/* ---------- 保存（端末の中だけ） ---------- */
+const db = (() => { let p;
+  const open = () => p ||= new Promise((ok, ng) => { const r = indexedDB.open('atenashi', 3);
+    r.onupgradeneeded = () => { for (const s of ['areas', 'walks', 'places', 'notes', 'stones']) if (!r.result.objectStoreNames.contains(s)) r.result.createObjectStore(s, { keyPath: 'id' }); };
+    r.onsuccess = () => { r.result.onversionchange = () => r.result.close(); ok(r.result); }; r.onerror = () => ng(r.error); });
+  const run = async (st, mode, f) => { const d = await open(); return new Promise((ok, ng) => { const t = d.transaction(st, mode), q = f(t.objectStore(st));
+    t.oncomplete = () => ok(q && q.result); t.onerror = t.onabort = () => ng(t.error); }); };
+  return { all: st => run(st, 'readonly', s => s.getAll()), put: (st, ...v) => run(st, 'readwrite', s => { for (const x of v) s.put(x); }), del: (st, id) => run(st, 'readwrite', s => { s.delete(id); }) }; })();
+
+let importing = false;
+
+/* ---------- 位置と向き ---------- */
+let pos = null, watchId = null, geoErr = '', compass = null, compassAt = 0, wake = null;
+function startSensors() {
+  if (watchId == null) { geoErr = '';
+    watchId = navigator.geolocation.watchPosition(p => { geoErr = ''; const c = p.coords;
+      pos = { la: c.latitude, lo: c.longitude, acc: c.accuracy, sp: c.speed || 0, hd: c.heading, at: Date.now() }; store.set('last', [+c.latitude.toFixed(3), +c.longitude.toFixed(3)]); onPos(); record(); border(); hint(); },
+      e => { geoErr = e.code === 1 ? 'denied' : 'wait'; if (e.code === 1) stopSensors(); onPos(); }, { enableHighAccuracy: true, maximumAge: 2000, timeout: 30000 }); }
+  addEventListener('deviceorientationabsolute', onOri); addEventListener('deviceorientation', onOri);
+  navigator.wakeLock?.request('screen').then(w => wake = w).catch(() => {});
+}
+function stopSensors() { if (watchId != null) navigator.geolocation.clearWatch(watchId); watchId = null; pos = null; compass = null;
+  removeEventListener('deviceorientationabsolute', onOri); removeEventListener('deviceorientation', onOri); wake?.release?.().catch(() => {}); wake = null; }
+async function askCompass() { try { await DeviceOrientationEvent.requestPermission?.(); } catch {} }
+let vx = 0, vy = 0;
+function onOri(e) {
+  let h;
+  if (typeof e.webkitCompassHeading === 'number') h = e.webkitCompassHeading;
+  else if ((e.absolute || e.type === 'deviceorientationabsolute') && e.alpha != null) {
+    const A = rad(e.alpha), B = rad(e.beta || 0), G = rad(e.gamma || 0);
+    // 寝かせても立てても同じ向きになるよう、画面の上方向と背面方向を足す
+    const x = -Math.cos(B) * Math.sin(A) - (Math.cos(A) * Math.sin(G) + Math.cos(G) * Math.sin(A) * Math.sin(B));
+    const y = Math.cos(A) * Math.cos(B) - (Math.sin(A) * Math.sin(G) - Math.cos(A) * Math.cos(G) * Math.sin(B));
+    if (Math.hypot(x, y) < .1) return; h = deg(Math.atan2(x, y));
+  } else return;
+  h += screen.orientation?.angle || 0;
+  const k = compass == null || Date.now() - compassAt > 2000 ? 1 : .18; vx += (Math.sin(rad(h)) - vx) * k; vy += (Math.cos(rad(h)) - vy) * k;
+  compass = mod(deg(Math.atan2(vx, vy)), 360); compassAt = Date.now();
+}
+function heading() { // [度, どこから]
+  const live = compass != null && Date.now() - compassAt < 2500, moving = pos && pos.sp > .8 && pos.hd != null && !isNaN(pos.hd);
+  if (set.base === 'course' && moving) return [pos.hd, 'course'];
+  if (live && set.base !== 'course') return [compass - (pos ? declination(pos.la, pos.lo) : 0), 'compass'];
+  if (moving) return [pos.hd, 'course'];
+  if (live) return [compass - (pos ? declination(pos.la, pos.lo) : 0), 'compass'];
+  return [0, 'north'];
+}
+
+/* ---------- 状態 ---------- */
+const set = Object.assign({ off: [], base: 'device', by: 'dist', hint: true, border: true }, store.get('set', {}));
+if (set.v !== 2) { set.off = []; set.v = 2; store.set('set', set); }
+let areas = [], walks = [], places = [], notes = [], stones = [], walk = null, trip = store.get('trip', null), view = 'home', pendingMode = null, rot = 0, pendingSince = 0;
+const saveTrip = () => store.set('trip', trip), saveSet = () => store.set('set', set);
+const keyOf = s => s[0] + ',' + s[1];
+// いま立っている陸地の番号。いちばん近い候補と同じとみなす。船でしか行けない島が行き先にならないようにするため
+function landAt(la, lo) { let b = null, bd = 20000; for (const a of areas) for (const s of a.spots) if (s[5] != null && Math.abs(s[0] - la) < .18) { const d = dist(la, lo, s[0], s[1]); if (d < bd) { bd = d; b = s[5]; } } return b; }
+function candidates(la, lo, m, land = landAt(la, lo)) { const seen = new Set(), out = [];
+  const band = m.max / 110000;
+  for (const a of areas) for (const s of a.spots) { if (Math.abs(s[0] - la) > band || (land != null && s[5] != null && s[5] !== land) || set.off.includes(KIND[s[2]][1])) continue; const k = keyOf(s); if (seen.has(k)) continue;
+    const d = dist(la, lo, s[0], s[1]); if (d >= m.min && d < m.max) { seen.add(k); out.push(s); } } return out; }
+function pick(la, lo, m) { // 神社ばかりにならないよう、数の平方根で種類を選んでから中の1か所を選ぶ
+  let c = candidates(la, lo, m); const been = beenSet();
+  const fresh = c.filter(s => !been.has(keyOf(s))); if (fresh.length) c = fresh; if (!c.length) return null;
+  if (m.pref) { const far = c.filter(s => dist(la, lo, s[0], s[1]) >= m.pref); if (far.length) c = far; }
+  const by = {}; for (const s of c) (by[s[2]] ||= []).push(s);
+  const ks = Object.keys(by), w = ks.map(k => Math.sqrt(by[k].length)); let r = Math.random() * w.reduce((a, b) => a + b, 0), i = 0;
+  while (i < ks.length - 1 && (r -= w[i]) > 0) i++; const g = by[ks[i]]; return g[Math.floor(Math.random() * g.length)]; }
+
+const beenSet = () => { const b = new Set(); for (const w of walk ? [...walks, walk] : walks) for (const s of w.stops) b.add(s.la + ',' + s.lo); if (trip) { b.add(keyOf(trip.s)); if (trip.hold) b.add(keyOf(trip.hold)); } return b; };
+
+/* ---------- 散歩の記録 ---------- */
+const r5 = x => +x.toFixed(5);
+let savedAt = 0;
+const saveWalk = () => { if (!walk) return; savedAt = Date.now(); db.put('walks', walk).catch(() => {}); };
+function walkStart() { const t = Date.now(); walk = { id: t, t0: t, t1: null, from: [r5(pos.la), r5(pos.lo)], stops: [], seg: [], names: [], fresh: [], open: true }; saveWalk(); record(); }
+function closeWalk() { // いまの散歩を閉じる。ほとんど動いていなければ残さない
+  const w = walk; walk = null; if (!w) return null; w.open = false; w.t1 = Date.now(); delete w.at;
+  if (!w.stops.length && walkLen(w) < 50 && !stones.some(s => s.w === w.id)) { db.del('walks', w.id).catch(() => {}); return null; }
+  walks.push(w); db.put('walks', w).catch(() => {}); return w; }
+function record() { // 新しい現在地が来るたびに、線と地名を残す
+  if (!walk || !pos || pos.acc > 40 || pendingMode) return; const now = Date.now(), s = walk.seg[walk.seg.length - 1], n = s && s.length;
+  const d = n ? dist(s[n - 2], s[n - 1], pos.la, pos.lo) : 0;
+  if (!n || (walk.at && now - walk.at > 90000 && d > 60) || d > 400) walk.seg.push([r5(pos.la), r5(pos.lo)]); // 途切れた所は線をつながない
+  else if (d >= Math.max(8, pos.acc * .4)) s.push(r5(pos.la), r5(pos.lo));
+  walk.at = now; const p = nearName(pos.la, pos.lo); if (p) collect(p); if (now - savedAt > 15000) saveWalk(); }
+function nearName(la, lo) { let b = null, bd = 350; for (const a of areas) if (a.names) for (const n of a.names) if (Math.abs(n[0] - la) < .0034) { const d = dist(la, lo, n[0], n[1]); if (d < bd) { bd = d; b = n; } } return b; }
+function collect([la, lo, n, m, , c, w, q]) { let p = places.find(q => q.n === n && q.m === m && dist(q.la, q.lo, la, lo) < 1500);
+  if (!p) { p = { id: m + '|' + n + '|' + la + '|' + lo, n, m, la, lo, c, w, q, t: Date.now(), memo: '' }; places.push(p); db.put('places', p).catch(() => {}); walk.fresh.push(p.id); }
+  if (!walk.names.includes(p.id)) walk.names.push(p.id); }
+const walkLen = w => { let t = 0; for (const s of w.seg) for (let i = 2; i + 1 < s.length; i += 2) t += dist(s[i - 2], s[i - 1], s[i], s[i + 1]); return t; };
+const noteOf = s => notes.find(n => n.la === s.la && n.lo === s.lo) || notes.find(n => n.k === s.k && dist(n.la, n.lo, s.la, s.lo) < 40);
+function setNote(s, key, v) { let n = noteOf(s); if (!n) { if (!v) return; notes.push(n = { id: s.la + ',' + s.lo, la: s.la, lo: s.lo, k: s.k, n: '', memo: '' }); } n[key] = v; n.t = Date.now(); db.put('notes', n).catch(() => {}); }
+const titleOf = s => noteOf(s)?.n || s.n || KIND[s.k][0];
+const stopOf = s => ({ la: s[0], lo: s[1], k: s[2], n: s[3], p: s[4] });
+async function loadMine() { [walks, places, notes, stones] = await Promise.all(['walks', 'places', 'notes', 'stones'].map(s => db.all(s))); if (walk) walks = walks.filter(w => w.id !== walk.id); }
+async function bootMine() { await loadMine();
+  const old = store.get('log', null); // 前の版の「行った所」を引き継ぐ
+  if (old) { const w = old.map((l, i) => ({ id: l.t + i, t0: l.t, t1: l.t, stops: [{ la: l.la, lo: l.lo, k: l.k, n: l.n, p: l.p, t: l.t, how: l.how }], seg: [], names: [], fresh: [], open: false })); if (w.length) await db.put('walks', ...w); store.set('log', null); await loadMine(); }
+  for (const w of walks.filter(w => w.open)) if (trip && !walk) walk = w; else { w.open = false; w.t1 = w.at || w.t0; delete w.at; await db.put('walks', w); }
+  if (walk) walks = walks.filter(w => w !== walk); }
+
+/* ---------- 寄り道の気配 ---------- */
+let hintAt = 0, hinted = new Set();
+function hint() { const now = Date.now(); if (!set.hint || view !== 'walk' || trip?.st !== 'walk' || trip.det || trip.near || !pos || pos.acc > 40 || now - hintAt < 180000) return;
+  if (dist(pos.la, pos.lo, trip.from[0], trip.from[1]) < 150 || dist(pos.la, pos.lo, trip.s[0], trip.s[1]) < 250) return; const been = beenSet();
+  let b = null, bd = 120; for (const a of areas) for (const s of a.spots) if (Math.abs(s[0] - pos.la) < .0012 && !set.off.includes(KIND[s[2]][1]) && !hinted.has(keyOf(s)) && !been.has(keyOf(s))) { const d = dist(pos.la, pos.lo, s[0], s[1]); if (d < bd) { bd = d; b = s; } }
+  if (!b) return; hinted.add(keyOf(b)); hintAt = now; trip.near = { s: b, until: now + 120000 }; navigator.vibrate?.([70, 90, 70]); drawWalk(); }
+function detour() { if (!trip?.near || !pos) return; const s = trip.near.s; trip.hold = trip.s; trip.holdD = trip.d0; trip.s = s; trip.det = true; trip.near = null; trip.d0 = Math.max(60, dist(pos.la, pos.lo, s[0], s[1])); saveTrip(); drawWalk(); }
+function resume() { trip.s = trip.hold; trip.d0 = trip.holdD; trip.hold = null; trip.det = false; trip.st = 'walk'; trip.t1 = null; trip.how = null; pendingSince = hintAt = Date.now(); saveTrip(); startSensors(); show('walk'); drawWalk(); }
+
+/* ---------- 時刻と日の入り ---------- */
+function sunset(la, lo, d = new Date()) { const n = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate(), 12) / 864e5 + 2440587.5 - 2451545, J = n - lo / 360, M = rad(mod(357.5291 + .98560028 * J, 360));
+  const L = rad(mod(deg(M) + 1.9148 * Math.sin(M) + .02 * Math.sin(2 * M) + 282.9372, 360)), T = 2451545 + J + .0053 * Math.sin(M) - .0069 * Math.sin(2 * L), D = Math.asin(Math.sin(L) * Math.sin(rad(23.4397)));
+  const w = Math.acos((Math.sin(rad(-.833)) - Math.sin(rad(la)) * Math.sin(D)) / (Math.cos(rad(la)) * Math.cos(D))); return new Date((T + deg(w) / 360 - 2440587.5) * 864e5); }
+const hm = t => { const d = new Date(t); return d.getHours() + ':' + String(d.getMinutes()).padStart(2, '0'); };
+const md = t => { const d = new Date(t); return (d.getMonth() + 1) + '月' + d.getDate() + '日'; };
+const mins = ms => { const m = Math.max(1, Math.round(ms / 60000)); return m < 60 ? m + '分' : Math.floor(m / 60) + '時間' + (m % 60 ? m % 60 + '分' : ''); };
+
+/* ---------- 書き込みの欄 ---------- */
+// 名前とひとこと。書いたその場で端末に保存する
+function fields(s, onName) { const box = el('div', { className: 'fields' }), n = noteOf(s);
+  const add = (lab, node, key, cb) => { let t; const h = e => { clearTimeout(t); t = setTimeout(() => { setNote(s, key, node.value.trim()); cb?.(); }, e.type === 'change' ? 0 : 500); }; node.addEventListener('input', h); node.addEventListener('change', h); box.append(el('label', {}, lab, node)); };
+  if (!s.n) add('現地で読んだ名前', el('input', { type: 'text', value: n?.n || '', autocomplete: 'off', placeholder: '額や石碑で分かったら' }), 'n', onName);
+  add('ひとこと', el('textarea', { rows: 2, value: n?.memo || '' }), 'memo'); return box; }
+function describe(s) { const own = !s.n && noteOf(s)?.n, f = [s.n || own ? KIND[s.k][0] : '地図に名前は載っていません。']; if (own) f.push('名前は自分で書き足したものです。'); if (s.p) f.push(s.p + 'のあたり'); return f; }
+
+/* ---------- 散歩・地名の一覧 ---------- */
+let recFrom = 'home', recW = null;
+const placeById = id => places.find(p => p.id === id), namesOf = w => w.names.map(placeById).filter(Boolean);
+const out = (href, t) => el('a', { href, target: '_blank', rel: 'noopener noreferrer' }, t);
+function stopCard(s) { const sum = el('summary', {}), head = () => sum.replaceChildren(el('span', {}, titleOf(s), el('small', {}, [titleOf(s) === KIND[s.k][0] ? '' : KIND[s.k][0], s.p ? s.p + 'のあたり' : '', s.how === 'found' ? '' : '途中で答えを見た'].filter(Boolean).join('、')))); head();
+  return el('details', {}, sum, el('div', {}, fields(s, head), el('p', { className: 'links' }, mapLink(s.la, s.lo, 'Googleマップで見る')))); }
+function placeCard(p, note) { const a = el('textarea', { rows: 2, value: p.memo }); let t; const h = e => { clearTimeout(t); t = setTimeout(() => { p.memo = a.value.trim(); p.mt = Date.now(); db.put('places', p).catch(() => {}); }, e.type === 'change' ? 0 : 500); }; a.addEventListener('input', h); a.addEventListener('change', h);
+  return el('details', {}, el('summary', {}, el('span', {}, p.n, el('small', {}, [note || md(p.t) + 'に初めて通った', p.c === 1 ? '全国でここだけ' : ''].filter(Boolean).join('、')))), el('div', {}, el('p', { className: 'rare' }, rarity(p)), ...clues(p).map(t => el('p', { className: 'clue' }, t)), el('div', { className: 'fields' }, el('label', {}, '由来など、分かったこと', a)),
+    el('p', { className: 'links' }, out('https://www.google.com/search?q=' + encodeURIComponent(p.m + ' ' + p.n + ' 地名 由来'), '由来を検索する'), mapLink(p.la, p.lo, '地図で見る')))); }
+function openWalk(w, from) { recW = w; recFrom = from; show('rec'); $('#rtitle').textContent = md(w.t0) + 'の散歩'; const len = walkLen(w);
+  $('#rfact').textContent = (w.seg.length ? hm(w.t0) + 'に出て、' + hm(w.t1) + 'に終えました。' : '') + (len >= 50 ? 'たどった道は' + fmtS(len) + 'です。' : '');
+  const c = $('#rmap'); c.hidden = !w.seg.length; if (w.seg.length) { fitCanvas(c); paint(c, [w], fitView(c, [w]), w); }
+  $('#rstops').replaceChildren(...w.stops.map(stopCard)); $('#rstoph').hidden = !w.stops.length;
+  const ss = stones.filter(s => s.w === w.id); $('#rstones').replaceChildren(...ss.map(s => labelEl(stoneArt(s.k), stoneTitle(s), s.year || md(s.t), () => openStone(s, 'rec')))); $('#rstoneh').hidden = !ss.length;
+  const cr = w.cross || []; $('#rcross').textContent = cr.length ? '越えた境：' + crossText(cr) : '';
+  const ps = namesOf(w); $('#rnames').replaceChildren(...ps.map(p => placeCard(p, w.fresh.includes(p.id) ? 'はじめて通った' : '前にも通った'))); $('#rnameh').hidden = !ps.length; $('#rcopied').textContent = ''; $('#rtext').hidden = true;
+  $('#rdel').replaceChildren(twice('この散歩を消す', '本当に消す', async () => { walks = walks.filter(x => x !== w); await db.del('walks', w.id); goBack(); })); }
+function goBack() { if (recFrom === 'labels') return openLabels(); if (recFrom === 'walks') drawWalks(); show(recFrom); }
+function diary(w) { const len = walkLen(w), o = [md(w.t0) + 'の散歩']; if (w.seg.length) o.push(hm(w.t0) + 'に出て、' + hm(w.t1) + 'に終えた。' + (len >= 50 ? 'たどった道は' + fmtS(len) + '。' : ''));
+  for (const s of w.stops) { const n = noteOf(s), own = !s.n && n?.n; o.push((s.how === 'found' ? '着いた所：' : '途中で答えを見た所：') + (own || s.n || KIND[s.k][0]) + (own ? '（' + KIND[s.k][0] + '。名前は現地で読んだ）' : s.n ? '' : '（地図に名前は載っていない）') + (s.p ? '、' + s.p + 'のあたり' : '')); if (n?.memo) o.push('ひとこと：' + n.memo); }
+  for (const s of stones.filter(s => s.w === w.id)) { const y = eraYear(s.year); o.push('見つけた石：' + stoneTitle(s) + (s.year ? '、' + s.year + (y ? '（' + y + '年ごろ）' : '') : '') + (s.text ? '、「' + s.text.replace(/\n/g, ' ') + '」' : '') + (s.memo ? '。' + s.memo : '')); }
+  if (w.cross?.length) o.push('越えた境：' + crossText(w.cross));
+  const ps = namesOf(w); if (ps.length) o.push('通った地名：' + ps.map(p => p.n + (p.c === 1 ? '（全国でここだけ）' : '')).join('、')); return o.join('\n'); }
+function drawWalks() { const b = $('#wlist'); b.replaceChildren(); $('#nowalk').hidden = walks.length > 0;
+  for (const w of [...walks].sort((a, b) => b.t0 - a.t0)) { const len = walkLen(w); b.append(el('li', {}, el('button', { on: () => openWalk(w, 'walks') }, w.stops.map(titleOf).join('、') || '行き先なし', el('small', {}, [md(w.t0), len >= 50 ? fmtS(len) : '', w.names.length ? '地名' + w.names.length : ''].filter(Boolean).join('、'))))); } }
+function drawNames() { const b = $('#nlist'); b.replaceChildren(); $('#noname').hidden = places.length > 0; const by = {}; for (const p of places) (by[p.m] ||= []).push(p);
+  for (const m of Object.keys(by).sort((a, b) => by[b].length - by[a].length)) b.append(el('h3', {}, m), ...by[m].sort((a, b) => b.t - a.t).map(p => placeCard(p))); }
+
+/* ---------- 余白の地図 ---------- */
+function fitCanvas(c) { const r = c.getBoundingClientRect(), k = devicePixelRatio || 1; c.width = Math.round(r.width * k); c.height = Math.round(r.height * k); }
+function fitView(c, ws) { let a = 90, b = -90, x = 180, y = -180; const add = (la, lo) => { a = Math.min(a, la); b = Math.max(b, la); x = Math.min(x, lo); y = Math.max(y, lo); };
+  for (const w of ws) { for (const s of w.seg) for (let i = 0; i + 1 < s.length; i += 2) add(s[i], s[i + 1]); if (w.seg.length) for (const s of w.stops) if (s.how === 'found') add(s.la, s.lo); } if (a > b) return null;
+  const k = devicePixelRatio || 1, W = c.width / k, H = c.height / k, la = (a + b) / 2; return { la, lo: (x + y) / 2, s: Math.min(.9, (W - 130) / Math.max((y - x) * 111320 * Math.cos(rad(la)), 60), (H - 150) / Math.max((b - a) * 110950, 60)) }; }
+// 地形図の枠と記号
+const FR = { l: 30, r: 12, t: 26, b: 30 };
+function sym(g, k, x, y) { g.lineWidth = 2; g.strokeStyle = g.fillStyle = '#2a2620'; const box = (w, h) => { g.fillStyle = '#efe6d0'; g.fillRect(x - w / 2, y - h / 2, w, h); g.strokeRect(x - w / 2, y - h / 2, w, h); g.fillStyle = '#2a2620'; }, line = (...p) => { g.beginPath(); p.forEach(([a, b], i) => g[i ? 'lineTo' : 'moveTo'](x + a, y + b)); g.stroke(); };
+  if (k === 'stone') { g.fillStyle = '#c0341f'; g.beginPath(); g.moveTo(x - 5, y + 7); g.lineTo(x - 5, y - 3); g.arc(x, y - 3, 5, Math.PI, 0); g.lineTo(x + 5, y + 7); g.closePath(); g.fill(); g.lineWidth = 1.5; g.strokeStyle = '#efe6d0'; g.stroke(); }
+  else if (k === 'jinja') { g.lineWidth = 5; g.strokeStyle = '#efe6d0'; line([-9, -6], [9, -6]); line([-5, -6], [-5, 8]); line([5, -6], [5, 8]); g.lineWidth = 2; g.strokeStyle = '#2a2620'; line([-9, -7], [9, -7]); line([-7, -2], [7, -2]); line([-5, -7], [-5, 8]); line([5, -7], [5, 8]); }
+  else if (k === 'tera') { g.font = '700 18px "Noto Sans JP",sans-serif'; g.lineWidth = 4; g.strokeStyle = '#efe6d0'; g.strokeText('卍', x - 9, y + 7); g.fillText('卍', x - 9, y + 7); }
+  else if (k === 'hi' || k === 'densho') { box(11, 11); line([0, -6], [0, -13]); }
+  else if (k === 'hashi') { line([-9, -3], [-6, -6], [6, -6], [9, -3]); line([-9, 9], [-6, 6], [6, 6], [9, 9]); }
+  else if (k === 'sankaku' || k === 'kijun' || k === 'yama') { g.fillStyle = '#efe6d0'; g.beginPath(); g.moveTo(x, y - 9); g.lineTo(x + 9, y + 7); g.lineTo(x - 9, y + 7); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#2a2620'; if (k !== 'yama') { g.beginPath(); g.arc(x, y + 1, 1.8, 0, 7); g.fill(); } }
+  else if (k === 'eki') { g.fillRect(x - 9, y - 5, 18, 10); g.fillStyle = '#efe6d0'; g.fillRect(x - 3, y - 2, 6, 4); }
+  else { box(12, 12); g.beginPath(); g.arc(x, y, 2.4, 0, 7); g.fill(); } }
+const arc = (v, step) => { const s = Math.round(v * 3600), d = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return step >= 60 ? d + '°' + String(m).padStart(2, '0') + '′' : m + '′' + String(s % 60).padStart(2, '0') + '″'; };
+function paint(c, ws, v, hot) { const g = c.getContext('2d'), k = devicePixelRatio || 1, W = c.width / k, H = c.height / k, ink = '#2a2620', pap = '#efe6d0'; g.setTransform(k, 0, 0, k, 0, 0); g.fillStyle = pap; g.fillRect(0, 0, W, H);
+  const L = FR.l, Tp = FR.t, Rt = W - FR.r, B = H - FR.b, cx = (L + Rt) / 2, cy = (Tp + B) / 2, boxes = [];
+  const frame = () => { g.strokeStyle = ink; g.lineWidth = 2.5; g.strokeRect(L, Tp, Rt - L, B - Tp); g.lineWidth = 1; g.strokeRect(L - 4, Tp - 4, Rt - L + 8, B - Tp + 8); };
+  if (!v) return frame(); const kx = 111320 * Math.cos(rad(v.la)) * v.s, ky = 110950 * v.s, X = lo => (lo - v.lo) * kx + cx, Y = la => cy - (la - v.la) * ky, seen = (x, y) => x > L + 4 && x < Rt - 4 && y > Tp + 4 && y < B - 4;
+  // 経緯線。目盛りは本物の緯度と経度
+  const step = [1, 2, 5, 10, 15, 30, 60, 120, 300, 600, 1800, 3600, 7200, 18000].find(q => q / 3600 * kx > 66) || 36000, st = step / 3600; g.strokeStyle = '#c3b999'; g.lineWidth = 1; g.fillStyle = ink; g.font = '11px "PT Sans Narrow","Roboto Condensed",system-ui,sans-serif'; g.textAlign = 'center';
+  for (let q = Math.ceil((v.lo - (cx - L) / kx) / st) * st; X(q) < Rt; q += st) { const x = X(q); g.beginPath(); g.moveTo(x, Tp); g.lineTo(x, B); g.stroke(); if (x > L + 16 && x < Rt - 20) g.fillText(arc(q, step), x, Tp - 9); }
+  for (let q = Math.ceil((v.la - (B - cy) / ky) / st) * st; Y(q) > Tp; q += st) { const y = Y(q); g.beginPath(); g.moveTo(L, y); g.lineTo(Rt, y); g.stroke(); if (y < B - 20 && y > Tp + 20) { g.save(); g.translate(L - 9, y); g.rotate(-Math.PI / 2); g.fillText(arc(q, step), 0, 0); g.restore(); } }
+  g.textAlign = 'left'; g.save(); g.beginPath(); g.rect(L, Tp, Rt - L, B - Tp); g.clip(); g.lineJoin = g.lineCap = 'round';
+  const trace = s => { g.beginPath(); g.moveTo(X(s[1]), Y(s[0])); for (let i = 2; i + 1 < s.length; i += 2) g.lineTo(X(s[i + 1]), Y(s[i])); if (s.length === 2) g.lineTo(X(s[1]) + .1, Y(s[0])); g.stroke(); };
+  for (const w of [...ws].sort((a, b) => (a === hot) - (b === hot))) for (const s of w.seg) { g.strokeStyle = ink; g.lineWidth = w === hot ? 7 : 3; trace(s); if (w === hot) { g.strokeStyle = '#d9772b'; g.lineWidth = 4; trace(s); } }
+  // 越えた境は、道を横切る破線の印
+  g.strokeStyle = '#17565c'; g.lineWidth = 2; for (const w of ws) for (const q of w.cross || []) { const x = X(q.lo), y = Y(q.la); if (seen(x, y)) { g.setLineDash([5, 3]); g.beginPath(); g.moveTo(x - 13, y - 9); g.lineTo(x + 13, y + 9); g.stroke(); g.setLineDash([]); } }
+  const label = (t, x, y, font, off = 12) => { g.font = font; const w = g.measureText(t).width; for (const [ox, oy] of [[off, 5], [-w - off, 5], [-w / 2, -off - 2], [-w / 2, off + 12]]) { const b = [x + ox - 3, y + oy - 13, x + ox + w + 3, y + oy + 5];
+      if (b[0] < L + 3 || b[2] > Rt - 3 || b[1] < Tp + 3 || b[3] > B - 3 || boxes.some(q => b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1])) continue;
+      boxes.push(b); g.lineWidth = 4; g.strokeStyle = pap; g.strokeText(t, x + ox, y + oy); g.fillText(t, x + ox, y + oy); return; } };
+  boxes.push([L, B - 30, L + 150, B]);
+  const dots = []; for (const w of ws) for (const s of w.stops) if (s.how === 'found') dots.push([s.k, titleOf(s), X(s.lo), Y(s.la)]); const ids = new Set(ws.map(w => w.id)); for (const s of stones) if (ws === walks || ids.has(s.w)) dots.push(['stone', stoneTitle(s), X(s.lo), Y(s.la)]);
+  const on = dots.filter(d => seen(d[2], d[3])); for (const [, , x, y] of on) boxes.push([x - 9, y - 9, x + 9, y + 9]); for (const [q, , x, y] of on) sym(g, q, x, y); g.fillStyle = ink; for (const [q, t, x, y] of on) { g.fillStyle = q === 'stone' ? '#9c2816' : ink; label(t, x, y, '700 14px "Noto Sans JP",system-ui,sans-serif'); }
+  g.fillStyle = '#4a4436'; for (const p of new Set(ws.flatMap(namesOf))) { const x = X(p.lo), y = Y(p.la); if (seen(x, y)) label(p.n, x, y, '13px "Noto Sans JP",system-ui,sans-serif', 2); }
+  // 白黒の縮尺棒
+  const m = [20, 50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000].find(q => q * v.s > 60) || 200000, w = m * v.s, x0 = L + 10, y0 = B - 14; g.fillStyle = pap; g.fillRect(L + 1.5, B - 32, w + 62, 30.5);
+  for (let i = 0; i < 4; i++) { g.fillStyle = i % 2 ? pap : ink; g.fillRect(x0 + w * i / 4, y0, w / 4, 5); } g.strokeStyle = ink; g.lineWidth = 1; g.strokeRect(x0, y0, w, 5); g.fillStyle = ink; g.font = '12px "PT Sans Narrow","Roboto Condensed",system-ui,sans-serif'; g.fillText('0', x0 - 2, y0 - 4); g.fillText(m >= 1000 ? m / 1000 + 'km' : m + 'm', x0 + w - 6, y0 - 4);
+  g.restore(); frame(); g.fillStyle = ink; g.font = '12px "PT Sans Narrow","Roboto Condensed",system-ui,sans-serif'; g.fillText('上が北', L, H - 9); g.textAlign = 'right'; g.font = '13px Fuda,sans-serif'; g.fillText('СЪЁМКА ' + new Date((hot || ws[0]).t0).getFullYear(), Rt, H - 9); g.textAlign = 'left'; }
+let mv = null;
+const newest = () => walks.filter(w => w.seg.length).sort((a, b) => b.t0 - a.t0)[0], paintAll = () => paint($('#cv'), walks, mv, newest());
+function openMap() { show('map'); const c = $('#cv'), n = newest(); $('#nomap').hidden = !!n; $('#mapbtn').hidden = !n; fitCanvas(c); mv = n ? fitView(c, [n]) : null; paintAll(); }
+function mapTouch() { const c = $('#cv'), pt = new Map(), at = e => { const r = c.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  const shift = (dx, dy) => { mv.lo -= dx / mv.s / 111320 / Math.cos(rad(mv.la)); mv.la += dy / mv.s / 110950; };
+  const zoom = (f, x, y) => { const w = (c.clientWidth + FR.l - FR.r) / 2, h = (c.clientHeight + FR.t - FR.b) / 2; shift(w - x, h - y); mv.s = Math.max(.0002, Math.min(3, mv.s * f)); shift(x - w, y - h); };
+  c.addEventListener('pointerdown', e => { c.setPointerCapture(e.pointerId); pt.set(e.pointerId, at(e)); });
+  c.addEventListener('pointermove', e => { if (!pt.has(e.pointerId) || !mv) return; const p = at(e), q = pt.get(e.pointerId), o = [...pt].find(([i]) => i !== e.pointerId)?.[1];
+    if (o) zoom(Math.hypot(p[0] - o[0], p[1] - o[1]) / Math.max(1, Math.hypot(q[0] - o[0], q[1] - o[1])), o[0], o[1]); else shift(p[0] - q[0], p[1] - q[1]); pt.set(e.pointerId, p); requestAnimationFrame(paintAll); });
+  for (const t of ['pointerup', 'pointercancel']) c.addEventListener(t, e => pt.delete(e.pointerId));
+  c.addEventListener('wheel', e => { if (!mv) return; e.preventDefault(); zoom(e.deltaY < 0 ? 1.2 : 1 / 1.2, ...at(e)); paintAll(); }, { passive: false });
+  const by = f => () => { zoom(f, c.clientWidth / 2, c.clientHeight / 2); paintAll(); }; $('#zin').onclick = by(1.6); $('#zout').onclick = by(1 / 1.6);
+  $('#zall').onclick = () => { mv = fitView(c, walks); paintAll(); }; $('#zlast').onclick = () => { mv = fitView(c, [newest()]); paintAll(); };
+  addEventListener('resize', () => { if (view === 'map') { fitCanvas(c); paintAll(); } }); }
+
+/* ---------- 控え ---------- */
+function backup() { const d = new Date(), name = 'atenashi-hikae-' + d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') + '.json';
+  const u = URL.createObjectURL(new Blob([JSON.stringify({ app: 'atenashi', v: 2, at: Date.now(), walks, places, notes, stones })], { type: 'application/json' })), a = el('a', { href: u, download: name }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000);
+  store.set('hikae', Date.now()); drawHome(); $('#bkmsg').textContent = name + ' を書き出しました。端末の「ダウンロード」に入ります。'; }
+async function restore(file) { const ms = $('#bkmsg');
+  try { const j = JSON.parse(await file.text()); if (j.app !== 'atenashi' || ![j.walks, j.places, j.notes].every(Array.isArray)) throw 0;
+    const nw = j.walks.filter(w => !walks.some(x => x.id === w.id)).map(w => ({ ...w, open: false })), np = [], nn = [], ns = (Array.isArray(j.stones) ? j.stones : []).filter(s => STONE[s.k] && !stones.some(x => x.id === s.id && (x.mt || 0) >= (s.mt || 0)));
+    for (const p of j.places) { const o = places.find(x => x.id === p.id); if (!o) np.push(p); else if ((p.mt || 0) > (o.mt || 0) || p.t < o.t) np.push({ ...((p.mt || 0) > (o.mt || 0) ? p : o), t: Math.min(p.t, o.t) }); }
+    for (const n of j.notes) { const o = notes.find(x => x.id === n.id); if (!o || (n.t || 0) > (o.t || 0)) nn.push(n); }
+    if (nw.length) await db.put('walks', ...nw); if (np.length) await db.put('places', ...np); if (nn.length) await db.put('notes', ...nn); if (ns.length) await db.put('stones', ...ns); await loadMine(); drawHome();
+    ms.textContent = nw.length + np.length + nn.length + ns.length ? '散歩' + nw.length + '回、地名' + np.length + '、書き込み' + nn.length + '、石' + ns.length + 'を読み込みました。今ある記録は残しています。' : '新しく足すものはありませんでした。'; }
+  catch { ms.textContent = 'このファイルは読み込めませんでした。「あてなし」で書き出したファイルを選んでください。'; } }
+
+/* ---------- 地名の手がかり ---------- */
+// 断定はしない。字は後から当てたものも多い
+const CLUE = [
+  [/谷地|萢/, '東北で「やち」は湿地をいうことば。同じような所を、千葉では谷津、東京や神奈川では谷戸と呼ぶことが多い。いまは田んぼになっているかもしれない。'],
+  [/谷津|谷戸|やと/, '台地に切れこんだ、湿った浅い谷かもしれない。千葉では谷津、東京や神奈川では谷戸、東北では谷地と呼ぶことが多い。'],
+  [/迫(?!町)/, '谷のせまった所かもしれない。西日本では「さこ」と読んで、小さな谷をいうことが多い。'],
+  [/沢$/, '小さな谷川かもしれない。「沢」の付く地名は東日本に多く、西日本では同じような所を「谷」ということが多い。'],
+  [/垣内/, '「かいと」と読むことが多い。近畿を中心に多い地名で、ひとまとまりの屋敷や集落をいう。'],
+  [/根小屋|根古屋|根古谷/, '山城のふもとにあった家並みかもしれない。近くの高い所に、城の跡がないか。'],
+  [/要害|城ノ内|城の内|城内|内城|本丸|二の丸|古城|城下/, '城に関わる名かもしれない。土塁や堀の跡のような、地面の盛り上がりやへこみを探す。'],
+  [/舘|館(?!山)/, '「たて」と読むなら、中世の館があった所かもしれない。東北に多い。まわりより少し高くないか。'],
+  [/十三塚/, '十三の塚を並べたという場所の名。いまも盛り土が残っていないか。'],
+  [/塚|壇/, '土を盛った所があったのかもしれない。古い墓、祭りの跡、道の目印など、訳はさまざま。'],
+  [/庚申/, '庚申塔や庚申堂があったのかもしれない。今もないか、道ばたを探す。'],
+  [/道祖神|塞ノ神|幸神|才ノ神|さいの神/, '村の境で悪いものを防ぐ神を祀った所かもしれない。'],
+  [/山ノ神|山の神|山神/, '山の神を祀った所かもしれない。小さな祠か、「山神」の石がないか。'],
+  [/水神|弁天|弁財天/, '水の神を祀った所かもしれない。川や池が、昔はもっと近くにあったのかもしれない。'],
+  [/八幡|稲荷|天神|明神|愛宕|熊野|諏訪|神明|伊勢|鹿島|白山|権現|雷神|春日|日吉|山王/, 'その神様を祀った社があった所かもしれない。今も残っているか、別の場所へ移されたか。'],
+  [/薬師|観音|地蔵|阿弥陀|不動|大日|虚空蔵|毘沙門|釈迦|文殊/, 'その仏を祀った堂があった所かもしれない。建物がなくても、石仏が残っていないか。'],
+  [/寺|堂|坊$|院$/, '寺や堂に関わる名かもしれない。今はなくても、墓や石塔が残っていないか。'],
+  [/門前|大門/, '寺や神社、館の門の前だったのかもしれない。何の門だったのか。'],
+  [/新田|新開|開拓|開墾/, '新しく開いた田や村の名。江戸時代に開かれたものが多い。水はどこから引いたのか。'],
+  [/屋敷/, '誰かの屋敷があった所か、家のかたまりの名かもしれない。上に付いた字が、人の名か仕事の名か。'],
+  [/鍛冶|金屋|鋳物師|多々良|紺屋|大工町|桶屋|塗師|細工/, '職人が住んだ所かもしれない。同じ仕事の人を集めて住まわせた町もある。'],
+  [/[一二三四五六七八九十]日(市|町)/, '決まった日に市が立った所かもしれない。五日町なら、五のつく日。'],
+  [/馬場/, '馬に乗る稽古や、馬を並べる場所だったのかもしれない。館や神社の近くに多い。'],
+  [/牧|駒|馬/, '馬を飼った所か、馬の通り道だったのかもしれない。馬頭観音がないか。'],
+  [/追分|札ノ辻|札の辻|辻/, '道の分かれ目。道しるべや石仏が置かれやすい。'],
+  [/境|堺|界/, '何かの境だった所。村の境なら、道祖神や庚申塔を探す。'],
+  [/番所|関所|木戸/, '人や物の出入りを見張った所かもしれない。昔の街道が通っていたのか。'],
+  [/宿$|宿町|伝馬|本陣/, '街道の宿場だったのかもしれない。道の幅や家の並び方に、名残がないか。'],
+  [/舟場|船場|舟渡|船渡|渡戸|河岸/, '舟の着いた所か、川の渡しかもしれない。今の川はどこを流れているか。'],
+  [/古川|古河|川跡/, '昔の川筋かもしれない。まわりより低い、曲がった土地が続いていないか。'],
+  [/堤|溜/, '東北では、ため池を「つつみ」ということが多い。池が残っているか、田んぼになったか。'],
+  [/崩|押切|押出|水押|抜$|欠$|破$/, '水や土が崩れた所をいうことのある字。ただし別の意味に当てた字も多いので、地形を見て確かめる。'],
+  [/沼|淵|潟|瀬|洲|須賀|浦/, '水に関わる名。今は水が見えなくても、昔は川や沼がここまで来ていたのかもしれない。'],
+  [/島/, '海から遠い「島」は、川や湿地の中の少し高い所をいうことがある。まわりより高いか。'],
+  [/狼|狐|猿|熊|猪|鹿|狸|蛇|鷹|鶴|雁|鷲|鴨/, '動物の名。本当にいたのか、言い伝えがあるのか、似た音に字を当てただけなのか。'],
+  [/鬼|天狗|姥|長者|念仏|竜|龍/, '言い伝えが残っていそうな名。図書館の郷土の棚で、市町村史か昔話の本を引く。'],
+  [/[一二三四五六七八九十百]+(貫|石|斗|俵|町歩|反)/, '土地の広さや年貢を表す数だったのかもしれない。誰が、何のために量ったのか。'],
+  [/萱|葭|葦|芦|蒲|菅|蓮/, '水辺や湿った土地に生える草の名。今も近くに生えているか。'],
+  [/杉|松|柳|桜|栗|榎|銀杏|柏|桂|椚|桑|梅/, '目印になる木か、林があったのかもしれない。古い木が残っていないか。'],
+  [/(?<![ノの城山館堀町寺])内$|別$/, '北海道や東北では、「ない」「べつ」がアイヌ語の沢や川に由来することがある。近くに川があるか。', [1, 2, 3, 4, 5, 6]]
+];
+const prefOf = m => { for (const a of areas) if (a.ken && a.names && a.names.some(n => n[3] === m)) return +a.ken; return 0; };
+const baseOf = p => p.n.slice(p.q || 0); // 合併で頭に付いた旧町村名を除いた部分
+const clues = p => CLUE.filter(([re, , pr]) => re.test(baseOf(p)) && (!pr || pr.includes(prefOf(p.m)))).slice(0, 2).map(c => c[1]);
+function rarity(p) { if (p.c == null) for (const a of areas) for (const n of a.names || []) if (n[2] === p.n && n[3] === p.m && n[5]) [p.c, p.w, p.q] = n.slice(5); const { c, w } = p; if (!c) return '';
+  return '「' + baseOf(p) + '」は' + (c === 1 ? '全国でここだけの名前' : '全国' + num(c) + '市区町村にある名前') + (w && w.length ? '。ほかに' + w.map(i => KEN[i - 1][1]).join('、') : ''); }
+
+/* ---------- 境の知らせ ---------- */
+const crossText = cr => { const o = [], had = new Set(); for (const q of cr) { const k = [q.a, q.b].sort().join('|'); if (had.has(k)) continue; had.add(k); const l = o.at(-1); if (l && l.at(-1) === q.a) l.push(q.b); else o.push([q.a, q.b]); } return o.map(l => l[0] + 'から' + l.slice(1).join('、')).join('。'); };
+let bPend = null, bAt = 0, bUntil = 0;
+function border() { // いちばん近い大字が入れ替わったら、境を越えたとみなす。位置は大まか
+  if (!walk || !pos || pos.acc > 40) return; const { la, lo } = pos; let b = null, bd = 2500;
+  for (const a of areas) for (const n of a.names || []) if (!n[4] && Math.abs(n[0] - la) < .023) { const d = dist(la, lo, n[0], n[1]); if (d < bd) { bd = d; b = n; } }
+  if (!b) return; const c = walk.cur, now = Date.now(); if (!c) { walk.cur = [b[2], b[3], b[0], b[1]]; return; }
+  if (c[0] === b[2] && c[1] === b[3]) { bPend = null; return; }
+  if (!bPend || bPend.n !== b[2] || bPend.m !== b[3]) { bPend = { n: b[2], m: b[3], la, lo }; return; }
+  if (dist(la, lo, bPend.la, bPend.lo) < 60 || dist(la, lo, c[2], c[3]) - bd < 60) return;
+  const city = c[1] !== b[3]; (walk.cross ||= []).push({ la: r5((la + bPend.la) / 2), lo: r5((lo + bPend.lo) / 2), a: city ? c[1] : c[0], b: city ? b[3] : b[2], t: now }); walk.cur = [b[2], b[3], b[0], b[1]]; bPend = null;
+  if (set.border && view === 'walk' && (city || now - bAt > 360000)) { bAt = now; bUntil = now + 90000; $('#cross').textContent = 'ここから' + (city ? b[3] : b[2] + 'のあたり') + 'です。境には道祖神や石仏が置かれていることがあります。'; navigator.vibrate?.([40, 60, 40]); drawWalk(); } }
+
+/* ---------- 年号 ---------- */
+const ERA = '仁治1240 寛元1243 宝治1247 建長1249 康元1256 正嘉1257 正元1259 文応1260 弘長1261 文永1264 建治1275 弘安1278 正応1288 永仁1293 正安1299 乾元1302 嘉元1303 徳治1306 延慶1308 応長1311 正和1312 文保1317 元応1319 元亨1321 正中1324 嘉暦1326 元徳1329 元弘1331 正慶1332 建武1334 延元1336 暦応1338 興国1340 康永1342 貞和1345 正平1346 観応1350 文和1352 延文1356 康安1361 貞治1362 応安1368 永和1375 康暦1379 永徳1381 至徳1384 嘉慶1387 康応1389 明徳1390 応永1394 正長1428 永享1429 嘉吉1441 文安1444 宝徳1449 享徳1452 康正1455 長禄1457 寛正1460 文正1466 応仁1467 文明1469 長享1487 延徳1489 明応1492 文亀1501 永正1504 大永1521 享禄1528 天文1532 弘治1555 永禄1558 元亀1570 天正1573 文禄1592 慶長1596 元和1615 寛永1624 正保1644 慶安1648 承応1652 明暦1655 万治1658 寛文1661 延宝1673 天和1681 貞享1684 元禄1688 宝永1704 正徳1711 享保1716 元文1736 寛保1741 延享1744 寛延1748 宝暦1751 明和1764 安永1772 天明1781 寛政1789 享和1801 文化1804 文政1818 天保1830 弘化1844 嘉永1848 安政1854 万延1860 文久1861 元治1864 慶応1865 明治1868 大正1912 昭和1926 平成1989 令和2019'.split(' ').map(s => [s.slice(0, 2), +s.slice(2)]);
+function eraYear(t) { t = t.replace(/[０-９]/g, c => String.fromCharCode(c.charCodeAt(0) - 65248)).replace(/\s/g, ''); const e = ERA.find(([n]) => t.includes(n)); if (!e) return null;
+  const m = t.slice(t.indexOf(e[0]) + 2).match(/^(元|[0-9]+|[〇一二三四五六七八九十廿卅]+)/); if (!m) return null; let n = 0;
+  if (m[1] === '元') n = 1; else if (/^[0-9]/.test(m[1])) n = +m[1]; else { const D = '〇一二三四五六七八九'; let cur = 0; for (const c of m[1]) { if (c === '十') { n += (cur || 1) * 10; cur = 0; } else if (c === '廿') { n += 20; cur = 0; } else if (c === '卅') { n += 30; cur = 0; } else cur = D.indexOf(c); } n += cur; }
+  const i = ERA.indexOf(e), next = ERA[i + 1]?.[1] ?? 2100; return n >= 1 && n <= 64 && e[1] + n - 1 <= next + 1 ? e[1] + n - 1 : null; }
+const yearText = t => { const y = eraYear(t); return y ? '西暦' + y + '年ごろ。およそ' + (new Date().getFullYear() - y) + '年前' : ''; };
+
+/* ---------- 野の石 ---------- */
+let stFrom = 'home', stEdit = null, stPos = null;
+const stoneTitle = s => STONE[s.k][0];
+function labelEl(svg, name, sub, on, big) { const e = el(on ? 'button' : 'div', { className: 'lab' + (big ? ' big' : '') }); if (on) e.addEventListener('click', on); e.innerHTML = svg; e.append(el('span', { className: 'cap' }, el('b', {}, name), el('small', {}, sub || ''))); return e; }
+function openStone(s, from) { stFrom = from; stEdit = s ? { ...s } : { id: Date.now(), k: '', text: '', year: '', memo: '', t: Date.now(), w: walk ? walk.id : null }; notice(''); show('stone');
+  $('#sttitle').textContent = s ? '石の記録を直す' : '石を記録する'; $('#sttext').value = stEdit.text; $('#styear').value = stEdit.year; $('#stmemo').value = stEdit.memo; $('#stmsg').textContent = ''; drawYear(); drawKinds();
+  $('#stdel').replaceChildren(...(s ? [el('p', { className: 'links' }, mapLink(s.la, s.lo, 'Googleマップで見る')), twice('この石を消す', '本当に消す', async () => { stones = stones.filter(x => x.id !== s.id); await db.del('stones', s.id); closeStone(); })] : []));
+  if (s) { $('#stpos').textContent = md(s.t) + 'に記録しました。'; return; }
+  if (pos && Date.now() - pos.at < 30000) { stPos = { la: r5(pos.la), lo: r5(pos.lo), acc: Math.round(pos.acc) }; return drawStPos(); }
+  stPos = null; $('#stpos').textContent = '現在地を調べています。先に書き始めてかまいません。';
+  navigator.geolocation.getCurrentPosition(p => { stPos = { la: r5(p.coords.latitude), lo: r5(p.coords.longitude), acc: Math.round(p.coords.accuracy) }; if (view === 'stone') drawStPos(); },
+    e => { $('#stpos').textContent = e.code === 1 ? '位置情報が許可されていないので記録できません。ブラウザの設定で許可してください。' : '現在地がつかめませんでした。空の見える所で開き直してください。'; }, { enableHighAccuracy: true, timeout: 60000, maximumAge: 5000 }); }
+const drawStPos = () => { $('#stpos').textContent = 'いま立っている所を記録します。誤差は' + stPos.acc + 'mほどです。'; };
+const drawYear = () => { $('#stad').textContent = yearText($('#styear').value); };
+function drawKinds() { const mark = () => { [...$('#stkinds').children].forEach(b => b.setAttribute('aria-pressed', stEdit.k === b.dataset.k)); $('#sthow').textContent = stEdit.k ? STONE[stEdit.k][1] : '近いものを選ぶと、見分け方が出ます。'; };
+  $('#stkinds').replaceChildren(...Object.keys(STONE).map(k => { const b = labelEl(stoneArt(k), STONE[k][0], '', () => { stEdit.k = k; $('#stmsg').textContent = ''; mark(); }); b.dataset.k = k; return b; })); mark(); }
+async function saveStone() { const m = $('#stmsg'); if (!stEdit.k) { m.textContent = '種類を選んでください。分からなければ「分からない石」で残せます。'; return; }
+  if (stEdit.la == null) { if (!stPos) { m.textContent = 'まだ現在地がつかめていません。もう少し待ってください。'; return; } Object.assign(stEdit, stPos); }
+  stEdit.text = $('#sttext').value.trim(); stEdit.year = $('#styear').value.trim(); stEdit.memo = $('#stmemo').value.trim(); stEdit.mt = Date.now(); const s = stEdit;
+  try { await db.put('stones', s); } catch { m.textContent = '保存できませんでした。端末の空きを確かめてください。'; return; } stones = [...stones.filter(x => x.id !== s.id), s]; closeStone(); if (view === 'stones') notice(stoneTitle(s) + 'を記録しました。'); }
+function closeStone() { if (stFrom === 'walk') { show('walk'); drawWalk(); } else if (stFrom === 'rec' && recW) openWalk(recW, recFrom); else openStones(); }
+function openStones() { show('stones'); $('#nostone').hidden = stones.length > 0; $('#stlist').replaceChildren(...[...stones].sort((a, b) => b.t - a.t).map(s => { const y = eraYear(s.year); return labelEl(stoneArt(s.k), stoneTitle(s), (s.year ? s.year + (y ? '（' + y + '）' : '') : s.text.slice(0, 14)) || md(s.t), () => openStone(s, 'stones')); })); }
+
+/* ---------- 集めたラベル ---------- */
+function openLabels() { show('labels'); const seen = new Set(), o = []; for (const w of [...walks].sort((a, b) => b.t0 - a.t0)) for (const s of [...w.stops].reverse()) if (s.how === 'found' && !seen.has(s.la + ',' + s.lo)) { seen.add(s.la + ',' + s.lo); o.push([s, w]); }
+  $('#nolabel').hidden = o.length > 0; $('#lblist').replaceChildren(...o.map(([s, w]) => labelEl(artOf(s.k), titleOf(s), s.p ? s.p.split('、').pop() : md(w.t0), () => openWalk(w, 'labels')))); }
+const labelCount = () => new Set(walks.flatMap(w => w.stops.filter(s => s.how === 'found').map(s => s.la + ',' + s.lo))).size;
+
+/* ---------- 画面 ---------- */
+function show(v) { view = v; for (const s of document.querySelectorAll('main > section')) s.hidden = s.id !== v; if (v !== 'walk' && v !== 'found') setWarm(0); scrollTo(0, 0);
+  if (v === 'home') drawHome(); }
+function setWarm(p) { document.documentElement.style.setProperty('--warm', (p * 100).toFixed(1) + '%'); }
+const num = n => n.toLocaleString('ja-JP');
+function notice(t) { const n = $('#notice'); n.textContent = t || ''; n.hidden = !t; }
+
+function drawHome() {
+  const last = store.get('last', null), land = last && landAt(last[0], last[1]), box = $('#modes'), now = Date.now(); box.replaceChildren();
+  $('#first').hidden = areas.length > 0; $('#ready').hidden = !areas.length; if (!areas.length) return;
+  $('#renew').hidden = !areas.some(a => a.ken && a.fmt !== FMT);
+  const ss = last && sunset(last[0], last[1]); $('#sun').textContent = ss ? '日の入りは' + hm(ss) + 'ごろ' + (now < ss ? 'です。' : 'でした。') : '';
+  for (const b of document.querySelectorAll('#by button')) b.setAttribute('aria-pressed', b.dataset.by === set.by);
+  for (const id in MODES) { const m = MODES[id]; if (!!m.t !== (set.by === 'time')) continue; const n = last ? candidates(last[0], last[1], m, land).length : null, back = now + m.t * 60000;
+    box.append(el('button', { className: 'mode', on: () => start(id) }, el('span', { className: 'num' }, m.big, m.t ? el('i', {}, m.unit) : el('small', {}, 'км', el('i', {}, 'まで'))),
+      el('span', { className: 'what' }, el('b', {}, m.t ? hm(back) + 'ごろ帰る' : m.name), el('span', {}, (m.t ? '片道' + fmtS(m.max) + 'まで' : fmtS(m.min) + '〜' + fmtS(m.max)).replace(/\.0km/g, 'km') + (n == null ? '' : '、候補' + n + 'か所')), m.t && ss && now < ss && back > ss ? el('span', {}, '帰りは日没後になります') : null))); }
+  $('#c-labels').textContent = labelCount() || ''; $('#c-stones').textContent = stones.length || ''; $('#c-names').textContent = places.length || ''; $('#c-walks').textContent = walks.length || '';
+  const cb = $('#cats'); cb.replaceChildren();
+  for (const c in CAT) { const i = el('input', { type: 'checkbox', checked: !set.off.includes(c) }); i.addEventListener('change', () => { set.off = i.checked ? set.off.filter(x => x !== c) : [...set.off, c]; saveSet(); drawHome(); });
+    cb.append(el('label', {}, i, CAT[c])); }
+  const ab = $('#areas'); ab.replaceChildren();
+  for (const a of areas) ab.append(el('li', {}, el('span', {}, a.name, el('small', {}, (a.ken ? '' : '半径' + a.km + 'km、') + num(a.spots.length) + 'か所')), twice('消す', '本当に消す', async () => { await db.del('areas', a.id); areas = await db.all('areas'); drawHome(); })));
+  for (const r of document.querySelectorAll('input[name=base]')) r.checked = r.value === set.base; $('#sethint').checked = set.hint; $('#setborder').checked = set.border;
+  const k = store.get('hikae', null); $('#lastbk').textContent = k ? '最後に書き出したのは' + md(k) + 'です。' : walks.length ? 'まだ一度も書き出していません。' : '';
+}
+const mapLink = (la, lo, t) => el('a', { href: 'https://www.google.com/maps/search/?api=1&query=' + la + ',' + lo, target: '_blank', rel: 'noopener noreferrer' }, t);
+function twice(a, b, f, cls = 'text') { const x = el('button', { className: cls }, a); let t; x.addEventListener('click', () => { if (x.dataset.arm) { clearTimeout(t); delete x.dataset.arm; x.textContent = a; f(); }
+  else { x.dataset.arm = 1; x.textContent = b; t = setTimeout(() => { delete x.dataset.arm; x.textContent = a; }, 3000); } }); return x; }
+
+async function start(id) { notice(''); await askCompass(); closeWalk(); hinted = new Set(); hintAt = 0; bPend = null; bAt = bUntil = 0; pendingMode = id; pendingSince = Date.now(); trip = null; saveTrip(); startSensors(); show('walk'); onPos(); }
+function begin(m) { const s = pick(pos.la, pos.lo, MODES[m]);
+  if (!s && trip) return notice('ここから選べる候補がほかにありませんでした。今の行き先のままにします。');
+  if (!s) { const out = !areas.some(a => a.spots.some(s => Math.abs(s[0] - pos.la) < .1 && dist(s[0], s[1], pos.la, pos.lo) < 10000)); pendingMode = null; show('home'); stopSensors();
+    notice(out ? '今いる場所の候補がまだ入っていません。「場所を足す」から取り込んでください。' : 'この距離には候補がありませんでした。別の距離を選ぶか、行き先の種類を増やしてください。'); return; }
+  const d = dist(pos.la, pos.lo, s[0], s[1]); notice(''); trip = { s, from: walk ? walk.from : [pos.la, pos.lo], d0: d, t0: Date.now(), m, st: 'walk' }; pendingMode = null; saveTrip(); if (!walk) walkStart(); drawWalk(); }
+function onPos() {
+  if (view !== 'walk') return;
+  if (geoErr === 'denied') { pendingMode = null; if (trip) { trip = trip.st === 'back' ? null : trip; saveTrip(); } show('home'); notice('位置情報が許可されていません。ブラウザの設定でこのページの位置情報を許可すると使えます。'); return; }
+  if (pendingMode && pos && (pos.acc <= 60 || (pos.acc <= 300 && Date.now() - pendingSince > 20000))) return begin(pendingMode);
+  drawWalk();
+}
+function goal() { return trip.st === 'back' ? trip.from : trip.s; }
+function drawWalk() {
+  const st = $('#state'), ready = trip && pos; $('#arrow').classList.toggle('idle', !ready); $('#walkmenu').hidden = !trip; $('#cancel').hidden = !!trip;
+  if (!ready) { $('#dist').replaceChildren(); st.textContent = pos && pos.acc > 300 ? '大まかな位置しか分かりません（誤差' + fmtS(pos.acc) + '）。空の見える所で待つか、位置情報の設定で「正確な位置」を許可してください。' : geoErr === 'wait' || (pendingSince && Date.now() - pendingSince > 15000) ? 'まだ現在地がつかめません。空の見える所で1〜2分待ってください。' : '現在地を調べています'; $('#near').hidden = $('#cross').hidden = true; setWarm(0); return; }
+  const [a, b] = goal(), d = dist(pos.la, pos.lo, a, b), back = trip.st === 'back';
+  [...$('#walkmenu').children].forEach((x, i) => x.hidden = back && i < 2);
+  const [n, u] = fmt(d); $('#dist').replaceChildren(n, el('small', {}, u === 'km' ? 'км' : 'м')); $('#dist').setAttribute('aria-label', 'あと' + n + (u === 'km' ? 'キロ' : 'メートル'));
+  setWarm(back ? .15 : Math.max(0, Math.min(1, 1 - d / trip.d0)));
+  if (trip.near && Date.now() > trip.near.until) trip.near = null; $('#near').hidden = !trip.near; $('#cross').hidden = Date.now() > bUntil;
+  const [, src] = heading(), old = Date.now() - pos.at > 30000;
+  st.textContent = old ? '現在地が途切れています。最後の位置で表示中です。' : (back ? '出発した場所へ戻る矢印です。' : '') + (src === 'north' ? '端末の向きが分かりません。画面の上が北です。' : pos.acc > 80 ? '現在地の誤差が' + Math.round(pos.acc) + 'mあります。' : '');
+  const r = back ? 50 : trip.det ? Math.min(45, KIND[trip.s[2]][2]) : KIND[trip.s[2]][2]; if (pos.acc < 150 && d <= r + Math.min(pos.acc, 40) * .5) back ? home2() : arrive();
+}
+function spin() { requestAnimationFrame(spin); if (view !== 'walk' || !trip || !pos) return;
+  const [a, b] = goal(), [h] = heading(), want = bearing(pos.la, pos.lo, a, b) - h, diff = mod(want - rot + 180, 360) - 180; rot += diff * .2;
+  $('#arrow').style.transform = 'rotate(' + rot.toFixed(1) + 'deg)'; }
+function arrive() { trip.st = 'near'; trip.t1 = Date.now(); saveTrip(); navigator.vibrate?.([200, 120, 200, 120, 500]); drawNear(); }
+function drawNear() { show('found'); setWarm(1); $('#guess').hidden = false; $('#answer').hidden = true; $('#endback').hidden = true; $('#flabel').hidden = true; }
+let tipI = 0;
+function drawTip(k, next) { const t = TIP[k]; tipI = next ? (tipI + 1) % t.length : Math.floor(Math.random() * t.length); $('#tip').textContent = t[tipI]; }
+function reveal(how) {
+  const s = stopOf(trip.s), left = pos ? dist(pos.la, pos.lo, s.la, s.lo) : null;
+  if (trip.st !== 'open') { trip.how = how; trip.left = left; trip.st = 'open'; trip.t1 ||= Date.now(); if (walk) { walk.stops.push({ ...s, t: trip.t1, how }); saveWalk(); } saveTrip(); }
+  how = trip.how; show('found'); setWarm(how === 'found' ? 1 : .25); $('#guess').hidden = true; $('#endback').hidden = true; $('#answer').hidden = false;
+  const head = () => { const l = labelEl(artOf(s.k), titleOf(s), '', null, true); l.querySelector('b').id = 'aname'; l.querySelector('b').tabIndex = -1; $('#flabel').replaceChildren(l); $('#akind').replaceChildren(...describe(s).map(t => el('span', {}, t))); }; $('#flabel').hidden = false; head();
+  $('#afact').textContent = how === 'found' ? (trip.det ? '寄り道で見つけました。' : '直線で' + fmtS(trip.d0) + '離れた所から、' + mins(trip.t1 - trip.t0) + 'かかりました。') : trip.left != null ? '答えを見た所から、あと' + fmtS(trip.left) + 'でした。' : '';
+  $('#tipbox').hidden = how !== 'found'; drawTip(s.k); $('#afields').replaceChildren(fields(s, head));
+  $('#amap').replaceChildren(mapLink(s.la, s.lo, 'Googleマップで見る'), out('https://maps.gsi.go.jp/#17/' + s.la + '/' + s.lo + '/', '地理院地図で見る'));
+  $('#resume').hidden = !trip.hold; $('#aname').focus({ preventScroll: true });
+}
+function home2() { navigator.vibrate?.(400); trip = null; saveTrip(); stopSensors(); show('found'); setWarm(.6); $('#guess').hidden = true; $('#answer').hidden = true; $('#endback').hidden = false; $('#flabel').hidden = true; }
+function finish() { trip = null; pendingMode = null; saveTrip(); stopSensors(); notice(''); const w = closeWalk(); w ? openWalk(w, 'home') : show('home'); }
+
+/* ---------- 取り込みの画面 ---------- */
+const KEN = [["01","北海道",15735],["02","青森県",4720],["03","岩手県",5658],["04","宮城県",4507],["05","秋田県",6226],["06","山形県",5921],["07","福島県",8435],["08","茨城県",6911],["09","栃木県",5252],["10","群馬県",4919],["11","埼玉県",6887],["12","千葉県",8443],["13","東京都",5998],["14","神奈川県",4753],["15","新潟県",10700],["16","富山県",4855],["17","石川県",4401],["18","福井県",4261],["19","山梨県",3637],["20","長野県",8699],["21","岐阜県",7983],["22","静岡県",7952],["23","愛知県",10065],["24","三重県",5557],["25","滋賀県",5230],["26","京都府",5248],["27","大阪府",4646],["28","兵庫県",9200],["29","奈良県",3845],["30","和歌山県",3401],["31","鳥取県",2505],["32","島根県",4089],["33","岡山県",5513],["34","広島県",6335],["35","山口県",4533],["36","徳島県",2713],["37","香川県",2861],["38","愛媛県",3815],["39","高知県",3487],["40","福岡県",8004],["41","佐賀県",3590],["42","長崎県",3946],["43","熊本県",5271],["44","大分県",5348],["45","宮崎県",2865],["46","鹿児島県",4618],["47","沖縄県",1441]]; // [番号, 県, か所]
+const AREA = [['北海道', 1, 1], ['東北', 2, 7], ['関東', 8, 14], ['中部', 15, 23], ['近畿', 24, 30], ['中国', 31, 35], ['四国', 36, 39], ['九州と沖縄', 40, 47]];
+const FMT = 5, hasKen = c => areas.some(a => a.ken === c && a.fmt === FMT);
+async function importKen(code) {
+  const r = await fetch('ken-' + code + '.json', { cache: 'no-cache' }); if (!r.ok) throw Error('http'); const j = await r.json();
+  const spots = j.spots.map(s => [s[0] / 1e5, s[1] / 1e5, j.kinds[s[2]], s[3] || '', j.places[s[4]], s[5] ?? j.land]);
+  const names = []; for (let i = 0; i < j.names.length; i += 4) { const q = j.names[i + 2] >> 1; names.push([j.names[i] / 1e4, j.names[i + 1] / 1e4, j.nl[q], j.ml[j.names[i + 3]], j.names[i + 2] & 1, j.nc[q], j.nw[q], j.nq[q]]); }
+  await db.put('areas', { id: 'ken' + code, ken: code, fmt: j.fmt, name: j.name, map: j.map, date: Date.now(), spots, names }); navigator.storage?.persist?.().catch(() => {}); return spots.length; }
+function drawKen() { const b = $('#ken'), open = new Set([...b.querySelectorAll('details[open]')].map(d => d.dataset.a)); b.replaceChildren();
+  for (const [n, from, to] of AREA) { const ks = KEN.filter(k => +k[0] >= from && +k[0] <= to), left = ks.filter(k => !hasKen(k[0])), ul = el('ul');
+    for (const [c, name, k] of ks) ul.append(el('li', {}, el('span', {}, name, el('small', {}, num(k) + 'か所')), hasKen(c) ? el('span', { className: 'has' }, '取り込み済み') : el('button', { className: 'text', 'aria-label': name + 'を取り込む', on: () => doKen([c], name) }, '取り込む')));
+    const d = el('details', {}, el('summary', {}, n, el('small', {}, left.length === ks.length ? '' : left.length ? ks.length - left.length + '県を取り込み済み' : '取り込み済み')),
+      el('div', {}, ks.length > 1 && left.length > 1 ? el('button', { className: 'fill', on: () => doKen(left.map(k => k[0]), left.length === ks.length ? n + ks.length + ({ 関東: '都県', 近畿: '府県' }[n] || '県') : '残り' + left.length + '県') }, left.length === ks.length ? n + 'をまとめて取り込む' : '残りをまとめて取り込む') : null, ul));
+    d.dataset.a = n; d.open = open.has(n); b.append(d); } }
+async function doKen(codes, label) { if (importing) return; importing = true; const ms = $('#kenmsg'); let n = 0, i = 0;
+  try { for (const c of codes) { ms.textContent = '取り込んでいます（' + ++i + '/' + codes.length + '）'; n += await importKen(c); } areas = await db.all('areas'); drawKen();
+    ms.textContent = label + 'の' + num(n) + 'か所を取り込みました。ここからは通信なしで使えます。'; $('#go').hidden = false; }
+  catch { areas = await db.all('areas'); drawKen(); ms.textContent = navigator.onLine === false ? '通信がつながっていません。Wi-Fiにつないで、もう一度押してください。' : '取り込めませんでした。少し待って、もう一度押してください。'; }
+  importing = false; }
+
+/* ---------- 起動 ---------- */
+$('#renewgo').onclick = async () => { const b = $('#renewgo'); b.disabled = true; let t = '取り込んだ県を新しくしました。'; try { for (const a of areas.filter(a => a.ken && a.fmt !== FMT)) await importKen(a.ken); } catch { t = navigator.onLine === false ? '通信がつながっていません。Wi-Fiにつないで、もう一度押してください。' : '新しくできませんでした。少し待って、もう一度押してください。'; }
+  areas = await db.all('areas'); b.disabled = false; drawHome(); notice(t); };
+for (const b of document.querySelectorAll('#by button')) b.onclick = () => { set.by = b.dataset.by; saveSet(); drawHome(); };
+$('#sethint').addEventListener('change', e => { set.hint = e.target.checked; saveSet(); });
+$('#near').onclick = detour; $('#resume').onclick = resume; $('#tipnext').onclick = () => drawTip(trip.s[2], true);
+$('#tomap').onclick = () => { notice(''); openMap(); }; $('#tonames').onclick = () => { notice(''); drawNames(); show('names'); }; $('#towalks').onclick = () => { notice(''); drawWalks(); show('walks'); };
+for (const b of document.querySelectorAll('.home')) b.onclick = () => show('home'); $('#rback').onclick = goBack;
+$('#tolabels').onclick = () => { notice(''); openLabels(); }; $('#tostones').onclick = () => { notice(''); openStones(); }; $('#newstone').onclick = () => openStone(null, 'stones');
+$('#stsave').onclick = saveStone; $('#stback').onclick = closeStone; $('#styear').addEventListener('input', drawYear); $('#setborder').addEventListener('change', e => { set.border = e.target.checked; saveSet(); });
+$('#rcopy').onclick = async () => { const t = diary(recW), m = $('#rcopied'); try { await navigator.clipboard.writeText(t); m.textContent = 'コピーしました。日記に貼り付けられます。'; } catch { const a = $('#rtext'); a.hidden = false; a.value = t; a.select(); m.textContent = '自動でコピーできませんでした。下の文を選んでコピーしてください。'; } };
+$('#bkout').onclick = backup; $('#bkin').addEventListener('change', e => { if (e.target.files[0]) restore(e.target.files[0]); e.target.value = ''; }); mapTouch();
+$('#tofetch').onclick = $('#addarea').onclick = () => { notice(''); $('#kenmsg').textContent = ''; $('#go').hidden = true; drawKen(); show('fetch'); }; $('#go').onclick = $('#fetchback').onclick = () => show('home');
+for (const r of document.querySelectorAll('input[name=base]')) r.addEventListener('change', () => { set.base = r.value; saveSet(); });
+$('#cancel').onclick = finish; $('#open').onclick = () => reveal('found');
+$('#goback').onclick = async () => { await askCompass(); trip.hold = null; trip.det = false; trip.st = 'back'; pendingSince = Date.now(); saveTrip(); startSensors(); show('walk'); drawWalk(); };
+$('#done').onclick = $('#done2').onclick = finish;
+$('#walkmenu').append(twice('行き先を変える', 'もう一度押すと変えます', () => { if (pos) begin(trip.m); }), twice('答えを見る', 'もう一度押すと答えが出ます', () => reveal('gave')), el('button', { className: 'text', on: () => openStone(null, 'walk') }, '石を記録'), twice('やめる', 'もう一度押すとやめます', finish));
+addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') saveWalk(); if (document.visibilityState === 'visible' && view === 'walk') navigator.wakeLock?.request('screen').then(w => wake = w).catch(() => {}); });
+setInterval(() => { if (view === 'walk') onPos(); }, 3000); requestAnimationFrame(spin);
+(async () => { try { areas = await db.all('areas'); await bootMine(); } catch { notice('このブラウザでは候補を保存できません。シークレットモードなら、通常のモードで開いてください。'); }
+  if (trip?.st === 'walk' || trip?.st === 'back') { pendingSince = Date.now(); startSensors(); show('walk'); drawWalk(); } else if (trip?.st === 'near') drawNear(); else if (trip?.st === 'open') reveal(); else show('home'); })();
+if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').then(r => {
+  const ask = w => { if (!navigator.serviceWorker.controller) return; const b = $('#upd'); b.hidden = false; b.onclick = () => w.postMessage('go'); };
+  if (r.waiting) ask(r.waiting); r.addEventListener('updatefound', () => { const w = r.installing; w.addEventListener('statechange', () => { if (w.state === 'installed') ask(w); }); });
+  let had = !!navigator.serviceWorker.controller; navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) location.reload(); had = true; }); }).catch(() => {});
+
+</script>
+</body>
+</html>
