@@ -7,12 +7,19 @@
 - 地図に載っていない石仏や石碑を見つけたら、種類、彫られた字、年号を記録できます。
 - 地名の手がかりは、字の形から考えられることを並べたものです。当て字も多いので、確かな由来ではありません。全国の数は、地図に載っている地名だけで数えています。
 - 歩いた線、通った地名、見つけた石、書き込んだ名前は、端末から書き出せます。書き出したファイル（`atenashi-hikae-….json`）には歩いた道が入っているので、このリポジトリには入れないでください。
+- 等高線と川は `tochi-01.bin`〜`tochi-47.bin`（全部で約136MB）です。置かなくても、ほかの機能は動きます。
+- 暦、月の出、星の方角は、端末の中の計算だけで出しています。
+- 「封をした行き先」は軽い目隠しで、暗号ではありません。
 - 直したときは `sw.js` の `VERSION` の数字を上げてください。上げないと、端末に古い版が残ります。
 
 ## 出典
 
 - 国土地理院 最適化ベクトルタイル（2026年11月版、個人が加工） https://maps.gsi.go.jp/development/ichiran.html
 - 市区町村の境：国土数値情報（行政区域データ）をスマートニュース メディア研究所が加工したもの https://github.com/smartnews-smri/japan-topography
+- 地質：産総研地質調査総合センター，20万分の1日本シームレス地質図V2（地質図更新日：2026年5月10日）を個人が加工 https://gbank.gsj.jp/seamless/
+- 『遠野物語』：柳田国男、1910年。青空文庫の本文（底本は岩波文庫「遠野物語・山の人生」、入力 Nana ohbe、校正 阿部哲也）から話の部分を取り出し、図を省き、縦書き用の繰り返し記号を文字に開いたもの https://www.aozora.gr.jp/cards/001566/card52504.html
+- 宮沢賢治（`kenji.json`）：『春と修羅』（1924年）の詩70本（長いものは一部）と、『注文の多い料理店』（1924年）、「雪渡り」「やまなし」「ざしき童子のはなし」など、生前に発表された童話の一節24か所。青空文庫の本文（入力 柴田卓治、土屋隆、蒋龍、マイマイマイ、r.sawai、校正 かとうかおり、noriko saito、田中敬三、小林繁雄、篠宮康彰）から抜き出し、注の番号を省き、縦書き用の繰り返し記号を文字に開いたもの https://www.aozora.gr.jp/index_pages/person81.html
+- QRコードの作成：qrcode-generator（Kazuhiko Arase、MIT License） https://github.com/kazuhikoarase/qrcode-generator （QRコードは株式会社デンソーウェーブの登録商標です）
 - 見出しの書体：Dela Gothic One（字を絞って使用） https://github.com/syakuzen/DelaGothic
 - 数字とキリル文字の書体：Russo One（Jovanny Lemonad）をもとに、字を絞って名前を変えたもの
 - 書体の使用許諾は `OFL.txt`（SIL Open Font License 1.1）
